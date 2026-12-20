@@ -7,33 +7,10 @@ redirect_from:
   - /about.html
 ---
 
-<!--
-  DRAFT FOR NADÈGE TO FILL IN.
-  Each paragraph below is a blank with a prompt. Replace the text in **[brackets]** with your own words.
-  Raw material from your CV is in the comments under each one, so you can reuse your own wording.
--->
+I am a Biomedical Engineering graduate (EIT) from the University of British Columbia, where I specialized in Cellular and Molecular Bioengineering. I am now pursuing a Master's in Cognitive Sciences at Sorbonne Université and Université Paris Cité, specializing in computational neuroscience and artificial intelligence. I am completing my Master's thesis at the Institut de Recherche Biomédicale des Armées (IRBA) under the supervision of Dr. Charles Verdonk and Dr. Michael Quiquempoix.
 
-**[Paragraph 1, who you are: your current programme and thesis lab, and your background. One to two sentences.]**
+My research moves across scales and domains. It began with cellular and molecular bioengineering, moved to understanding their systems-level effects in the brain, and has most recently turned towards programming and computational modeling, including the artificial intelligence models we have built inspired by neuron function within the brain.
 
-<!--
-  From your CV:
-  - M2 Cognitive Sciences, Computational Neuroscience and Artificial Intelligence (CNIA) track, Université Paris Cité and Sorbonne Université (Sept 2026 – Exp. Jun 2027)
-  - Research Intern, Master's (M2) Thesis, Institut de Recherche Biomédicale des Armées (IRBA)
-  - Bachelor of Applied Science in Biomedical Engineering with Distinction, University of British Columbia (UBC)
--->
+All of this centers around one question: how do systems break, and how can we fix them? Whether a system is biological or artificial, I study how it works by understanding how it fails. I am fascinated by human behavior, and I want to better understand how the underlying cellular biology of the brain gives rise to networks which produce erratic or disordered behavior. I want to understand the failure modes of AI models in the same way. I think computational modeling and interpretability will allow us to identify aberrations at the circuit level, enabling a targeted search for their causes: cellular biomarkers that bioengineering can fix, or internal mechanisms in AI models that can be corrected directly. I believe that interdisciplinarity is the key to making progress on problems that don't respect disciplinary boundaries.
 
-**[Paragraph 2, your research: what you've worked on and the methods you use. Two to three sentences.]**
-
-<!--
-  From your CV:
-  - "Implemented a Koopman operator-based variational autoencoder with a Transformer encoder (BRICK) from its published formulation, to model rs-fMRI dynamics in 19 Parkinson's disease patients receiving Low-Intensity Focused Ultrasound (LIFUS)"
-  - "Quantified the model's latent control mechanism through targeted signal perturbation and variance decomposition"
-  - "Investigating whether heartbeat-evoked potentials (HEPs), an EEG marker of cardiac interoception, distinguish neurofeedback learners from non-learners"
-  - "Analyzed EEG functional connectivity across three neuropsychiatric clinical datasets (MDD, Alzheimer's disease, schizophrenia)"
--->
-
-**[Paragraph 3, where you're heading: your interest in AI interpretability and why. One to two sentences.]**
-
-**[Paragraph 4, outside research: one sentence, e.g. volunteering at a food kitchen and hiking.]**
-
-You can find more on my [projects](/portfolio/) and in my [CV](/cv/).
+You can find more in my [overview](/overview/), my [projects](/portfolio/) and my [CV](/cv/).

@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "nadege" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Nadège Oger"
 title_separator          : "-"
 name                     : &name "Nadège Oger"
@@ -23,7 +23,7 @@ repository               : "nadegeooo/nadegeooo.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Nadège Oger"
   pronouns         : # example: "she/her"  
   bio              : "M2 student, Computational Neuroscience and Artificial Intelligence (CNIA)"
