@@ -11,54 +11,86 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+**Université Paris Cité and Sorbonne Université** · Paris, France · *Sept 2026 – Exp. Jun 2027*  
+M2 Cognitive Sciences, Computational Neuroscience and Artificial Intelligence (CNIA) track
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+**University of British Columbia (UBC)** · Vancouver, Canada · *Sept 2021 – May 2026*  
+Bachelor of Applied Science in Biomedical Engineering with Distinction  
+GPA: 81.0% · Dean's List 2024–25
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
+Research Experience
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
 
-Publications
+**Research Intern, Master's (M2) Thesis** · *Nov 2026 – Present*  
+[Institut de Recherche Biomédicale des Armées (IRBA)](https://irba.sante.defense.gouv.fr/) · Brétigny-sur-Orge, France
+* Investigating whether heartbeat-evoked potentials (HEPs), an EEG marker of cardiac interoception, distinguish neurofeedback learners from non-learners in a double-blind, placebo-controlled EEG neurofeedback study (N = 101).
+* Developing an HEP processing pipeline in Python: EEG artifact correction, ECG R-peak detection, R-peak-locked epoching, and cardiac field artifact control, with surrogate-heartbeat quality control.
+
+**Computational Neuroscience Research Intern** · *Jun 2026 – Aug 2026*  
+[McKeown Lab, UBC](https://mckeownlab.ca/) · Vancouver, Canada
+* Implemented a Koopman operator-based variational autoencoder with a Transformer encoder ([BRICK](https://pmc.ncbi.nlm.nih.gov/articles/PMC12628071/)) from its published formulation, to model rs-fMRI dynamics in 19 Parkinson's disease patients receiving Low-Intensity Focused Ultrasound (LIFUS) at two targets (VIM, zona incerta).
+* Quantified the model's latent control mechanism through targeted signal perturbation and variance decomposition, then validated the model's learned connectivity structure against independent neuroanatomical literature.
+* Identified an order-dependent priming effect in brain network dynamics, where the first LIFUS treatment altered the brain's response to a subsequent treatment. Distinct neural signatures for each stimulation target were consistent with leading theoretical models of Parkinsonian tremor.
+
+**Neuroscience Data Analyst** · *Jun 2025 – Aug 2025*  
+[Biotrial Neuroscience](https://www.biotrial.com/solutions-services/corelab/) · Rennes, France
+* Analyzed EEG functional connectivity across three neuropsychiatric clinical datasets (MDD, Alzheimer's disease, schizophrenia), identifying region-specific disruptions relevant to disease classification and early pharmacological effect.
+* Evaluated trade-offs between high-density (64-ch) and clinical-grade (32-ch) EEG systems. Determined that lower electrode count inflated connectivity values but preserved temporal trends, informing future study design.
+* Conducted mathematical review of functional connectivity metrics (coherence, PLI, wPLI, PLV) to evaluate vulnerability to volume conduction, lag sensitivity, and statistical reliability; findings informed selection of optimal metrics for streamlined analysis pipeline.
+
+**Microfluidics Research Intern** · *May 2023 – Sept 2024*  
+[Laboratory of Microtechnologies for Quantitative Biomedicine (µQB)](https://www.micro-qb.org/) · Vancouver, Canada
+* Optimized biochemical lysis solution for microfluidic probe (chemical composition, time-of-lysis, end concentration, mass spectrometry compatibility) to enable spatial proteomic analysis of adherent cell subpopulations.
+* Investigated cadherin-mediated pancreatic, breast, and prostate cancer cell adhesion strength via substrate coatings (collagen, fibronectin, serum) in TGF-beta signaling and epithelial-to-mesenchymal (EMT) pathways.
+* Presented research at the UBC SBME Symposium and delivered flash presentation to 100+ attendees at CBR/LSI Research Day. Fielded technical questions from researchers and faculty on design rationale and future applications.
+* Created impact summaries for successful grant proposals, and co-designed the laboratory website.
+
+**Laboratory Technician** · *May 2021 – Sept 2021, Apr 2022 – Sept 2022*  
+[BC NeuroImmunology Lab](https://bcneuro.ca/) · Vancouver, Canada
+* Conducted cell culture and molecular assays, including HEK 293T transfection with neuron antibody receptor DNA, ELISA, and Western blot, for Cell Based Assay diagnosis through fluorescence image microscopy.
+* Supported radioimmunoprecipitation (RIPA) assays and received comprehensive radiation training to safely handle I-125.
+
+Publications and Manuscripts
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
+
+* **Oger N.**\*, Ling Q.\*, …, McKeown M.J. Gain dynamics in the pallidum, zona incerta and sensorimotor cortex track tremor improvement after thalamic and incertal ultrasound stimulation in Parkinson's disease. *Manuscript in preparation* (\*co-first authors)
+
+Technical Projects
 ======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
+
+**Transplant Patient Trajectory Modeling** · Capstone Project (BMEG 457) · *Sept 2025 – May 2026*
+* Developed a predictive trajectory model for British Columbia (BC) Transplant to predict transplant outcomes, informing graft failure risk stratification and resource allocation for 300+ annual transplant patients in BC.
+* Designed a five-stage prediction pipeline spanning pre-operative risk assessment (Cox), post-transplant eGFR trajectory modeling (spline + LME), baseline and time-varying Cox survival models, and a Bayesian Joint Model (JMbayes2) for dynamic graft failure monitoring.
+* Built a clinician-facing dashboard for patient risk visualization and trend analysis for pilot implementation at the University of British Columbia Hospital.
+
+**Plasmid Design and Construction** · Synthetic Biology Bootcamp (BMEG 400H) · *Aug 2024*
+* Engineered fluorescent protein plasmids to study subcellular localization in HCT-116 mammalian cells.
+* Executed molecular cloning workflow (PCR amplification, Gibson Assembly, Golden Gate Assembly) and performed wetlab validation through gel electrophoresis and spectrophotometry.
+* Utilized NIH BLAST and Benchling tools to select a target gene and design an optimized plasmid cloning strategy, including construct layout and restriction site selection.
+
+Leadership
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
+
+**Project Manager** · UBC BEST Biochemical Innovations Team (BIT) · Vancouver, Canada · *Sept 2024 – Apr 2026*
+* Collaborated with a multidisciplinary team to investigate the effects of quercetin on insulin secretion in pancreatic islets.
+* Conducted islet picking, quercetin treatments and ELISAs on patient samples. Refined standard operating procedures.
+* Mentored 7 junior team members on lab protocols and experimental design. Conducted resume, cover letter and poster design and presentation workshops to prepare cohort for internships and research conferences.
+
+Technical Skills
 ======
-* Currently signed in to 43 different slack teams
+
+* **Laboratory Skills:** Mammalian cell culture, PCR, DNA transfection, molecular cloning (Gibson, Golden Gate, restriction-based), ELISA, Western blot, SDS-PAGE, RIPA, fluorescence microscopy, ImageJ, microfluidic probe, mass spectrometry, Benchling, NIH BLAST
+* **Neural Data:** EEG/ECG (MNE-Python, BESA), rs-fMRI, ICA, functional connectivity (coherence, PLI, wPLI), event-related potentials
+* **Programming & ML:** Python (PyTorch, TensorFlow, scikit-learn, SciPy, OpenCV), R, MATLAB, Git, deep learning (Transformers (self-attention), variational autoencoders, RNNs/LSTMs, CNNs, Koopman operator models of neural dynamics)
+* **Statistics:** Resampling and nonparametric inference (cluster-based permutation, permutation, bootstrap), multiple-comparison control (FDR, post-hoc contrasts), linear mixed-effects and survival models (Cox, Bayesian joint models), multiple and logistic regression, two-way ANOVA, power analysis, vector autoregression
+* **Certifications:** WHMIS, Biosafety, Chemical Safety, Radiation Safety, TCPS2 Ethics, CITI
+* **Languages:** English (native), French (native), Spanish (intermediate), Arabic (beginner)
+
+Awards, Grants and Scholarships
+======
+
+* **UBC Faculty of Medicine Summer Student Research Program**, 2026
+* **CBR/LSI Summer Studentship**, Centre for Blood Research / Life Sciences Institute, UBC, 2024
+* **Fonds Hélène-et-Léon-Lavoie**, Fondation Franco-Albertaine (healthcare studies), 2024
+* **BioTalent Canada Student Work Placement Program**, 2023–24
