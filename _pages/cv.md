@@ -12,12 +12,33 @@ redirect_from:
 Education
 ======
 
-**Université Paris Cité and Sorbonne Université** · Paris, France · *Sept 2026 – Exp. Jun 2027*  
-M2 Cognitive Sciences, Computational Neuroscience and Artificial Intelligence (CNIA) track
+<!-- Logos: save them as images/logos/paris-cite.png, images/logos/sorbonne.png and images/logos/ubc.png. Until then, they stay hidden. -->
 
-**University of British Columbia (UBC)** · Vancouver, Canada · *Sept 2021 – May 2026*  
-Bachelor of Applied Science in Biomedical Engineering with Distinction  
-GPA: 81.0% · Dean's List 2024–25
+<div class="cv-entry">
+  <div class="cv-entry__head">
+    <span class="cv-entry__title">
+      <img class="cv-entry__logo" src="/images/logos/paris-cite.png" alt="" onerror="this.remove()">
+      <img class="cv-entry__logo" src="/images/logos/sorbonne.png" alt="" onerror="this.remove()">
+      M2 Cognitive Sciences - Université Paris Cité and Sorbonne Université
+    </span>
+    <span class="cv-entry__dates">Sept 2026 - Exp. Jun 2027</span>
+  </div>
+  <p>Computational Neuroscience and Artificial Intelligence (CNIA) track.</p>
+  <p>Thesis: Master's thesis at the <a href="https://irba.sante.defense.gouv.fr/">Institut de Recherche Biomédicale des Armées (IRBA)</a>.</p>
+  <p>Supervisors: Dr. Charles Verdonk and Dr. Michael Quiquempoix.</p>
+</div>
+
+<div class="cv-entry">
+  <div class="cv-entry__head">
+    <span class="cv-entry__title">
+      <img class="cv-entry__logo" src="/images/logos/ubc.png" alt="" onerror="this.remove()">
+      BASc in Biomedical Engineering - University of British Columbia
+    </span>
+    <span class="cv-entry__dates">Sept 2021 - May 2026</span>
+  </div>
+  <p>Bachelor of Applied Science in Biomedical Engineering with Distinction, specialized in Cellular and Molecular Bioengineering.</p>
+  <p>GPA: 81.0% · Dean's List 2024–25.</p>
+</div>
 
 Research Experience
 ======

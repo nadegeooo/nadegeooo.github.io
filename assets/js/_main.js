@@ -14,6 +14,9 @@ const browserPref = window.matchMedia && window.matchMedia('(prefers-color-schem
 
 // Determine the computed theme, which can be "dark" or "light".
 function determineComputedTheme() {
+  // This site always uses its light colours.
+  return "light";
+
   // Determine the expected state of the theme toggle, which can be "dark", "light", or default "system"
   let themeSetting = localStorage.getItem("theme");
   themeSetting = (themeSetting != "dark" && themeSetting != "light" && themeSetting != "system") ? "system" : themeSetting;
@@ -28,7 +31,7 @@ function determineComputedTheme() {
 // Set the theme on page load or when explicitly called. Without an argument the
 // theme is the stored preference or, failing that, the OS/browser preference.
 function setTheme(theme) {
-  const use_theme = theme || determineComputedTheme();
+  const use_theme = "light"; // this site always uses its light colours
 
   if (use_theme === "dark") {
     $("html").attr("data-theme", "dark");

@@ -1,0 +1,88 @@
+/* ==========================================================================
+   SITE CUSTOMISATIONS (Nadège)
+   ========================================================================== */
+
+$hair-red   : #6b2a2e;  // matches the hair in the profile photo
+$light-red  : #9b3b40;  // links
+$ring-red   : #b5585d;  // ring around the profile photo
+
+/* Red bar across the top of every page */
+.masthead {
+  border-top: 5px solid $hair-red;
+}
+
+/* Reddish ring around the profile photo */
+.author__avatar img {
+  border: 4px solid $ring-red;
+  padding: 0;
+
+  @include breakpoint($large) {
+    padding: 0;
+    border: 4px solid $ring-red;
+  }
+}
+
+/* Every link in the same red */
+.page__content a,
+.author__urls a,
+.archive a,
+.page__footer a {
+  color: var(--global-link-color);
+
+  &:hover { color: var(--global-link-color-hover); }
+}
+
+/* Slightly smaller body text */
+.page__content,
+.archive {
+  font-size: 0.9em;
+}
+
+/* CV entries with a logo, title and dates (like the Education section) */
+.cv-entry {
+  margin: 0 0 1.4em;
+}
+
+.cv-entry__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25em 1em;
+}
+
+.cv-entry__title {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-weight: bold;
+}
+
+.cv-entry__logo {
+  width: 1.5em;
+  height: 1.5em;
+  object-fit: contain;
+  flex: none;
+}
+
+.cv-entry__dates {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.cv-entry p {
+  margin: 0.2em 0 0;
+}
+
+/* Let long sidebar lines (location, university) wrap instead of being cut off */
+.author__urls li {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  max-width: none;
+}
+
+.author__urls a,
+.author__urls li {
+  overflow-wrap: anywhere;
+}
