@@ -2,7 +2,7 @@
     NADEGE THEME - LIGHT ONLY
     ========================================================================== */
 /* Color codes used for the theme */
-$primary-color              : #6b2a2e;
+$primary-color              : #9b3b40;
 $gray                       : #7a8288;
 $dark-gray                  : mix(#000, $gray, 40%);
 $darker-gray                : mix(#000, $gray, 60%);
@@ -29,16 +29,16 @@ $sidebar-screen-min-width   : 1024px;
 /* Default light theme for the site */
 :root {
     --global-base-color                 : #{$primary-color};
-    --global-bg-color                   : #fff;
-    --global-footer-bg-color            : #f2f3f3;
-    --global-border-color               : #{$lighter-gray};
+    --global-bg-color                   : #faf6ef;
+    --global-footer-bg-color            : #f3ede3;
+    --global-border-color               : #e8dfd2;
     --global-dark-border-color          : #bdc1c4;
-    --global-code-background-color      : #fafafa;
+    --global-code-background-color      : #f3ede3;
     --global-code-text-color            : #{$darker-gray};
     --global-fig-caption-color          : mix(#fff,  #{$dark-gray}, 25%);
-    --global-link-color                 : #6b2a2e;
-    --global-link-color-hover           : mix(#000, #6b2a2e, 25%);
-    --global-link-color-visited         : #6b2a2e;  
+    --global-link-color                 : #9b3b40;
+    --global-link-color-hover           : #6b2a2e;
+    --global-link-color-visited         : #9b3b40;  
     --global-masthead-link-color        : #2b2b2b;
     --global-masthead-link-color-hover  : mix(#000, #{$gray}, 25%);    
     --global-text-color                 : #2b2b2b;
