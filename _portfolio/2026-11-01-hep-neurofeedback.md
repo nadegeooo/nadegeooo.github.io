@@ -3,7 +3,7 @@ title: "Heartbeat-evoked potentials and neurofeedback learning"
 collection: portfolio
 date: 2026-11-01
 dates: "Nov 2026 – present"
-filters: ["Neuro"]
+filters: ["Neuro", "Signal processing"]
 excerpt: "Master's thesis at IRBA on whether an EEG marker of cardiac interoception predicts neurofeedback learning."
 keywords: "heartbeat-evoked potentials, interoception, EEG neurofeedback, ECG R-peak detection, cardiac field artifact, cluster-based permutation statistics, MNE-Python"
 # To add your image: put it in images/projects/ and remove the # from the lines below.

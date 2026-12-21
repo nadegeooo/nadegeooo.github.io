@@ -3,7 +3,7 @@ title: "EEG functional connectivity in neuropsychiatric clinical trials"
 collection: portfolio
 date: 2025-06-01
 dates: "Jun 2025 – Aug 2025"
-filters: ["Neuro"]
+filters: ["Neuro", "Signal processing"]
 excerpt: "EEG connectivity analysis across depression, Alzheimer's and schizophrenia datasets at Biotrial."
 keywords: "EEG, functional connectivity, coherence, PLI, wPLI, PLV, volume conduction, depression, Alzheimer's disease, schizophrenia"
 # To add your image: put it in images/projects/ and remove the # from the lines below.
