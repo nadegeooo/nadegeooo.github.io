@@ -6,9 +6,32 @@ $hair-red   : #6b2a2e;  // matches the hair in the profile photo
 $light-red  : #9b3b40;  // links
 $ring-red   : #b5585d;  // ring around the profile photo
 
-/* Red bar across the top of every page */
-.masthead {
-  border-top: 5px solid $hair-red;
+/* Red top menu bar (behind the name, Overview, Projects, CV) */
+.masthead,
+.masthead .greedy-nav,
+.masthead .greedy-nav > .greedy-nav__toggle {
+  background: $hair-red;
+  border-bottom: 0;
+}
+
+.masthead .visible-links,
+.masthead .visible-links li,
+.masthead__menu,
+.masthead__inner-wrap {
+  background: transparent;
+}
+
+.masthead .visible-links a {
+  color: #fff;
+
+  &:hover { color: #f3dcdc; }
+  &:before { background: #fff; }  // underline under the current page
+}
+
+.masthead .navicon,
+.masthead .navicon:before,
+.masthead .navicon:after {
+  background: #fff;
 }
 
 /* Reddish ring around the profile photo */
@@ -46,7 +69,7 @@ $ring-red   : #b5585d;  // ring around the profile photo
 .cv-entry__head {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 0.25em 1em;
 }
@@ -59,9 +82,8 @@ $ring-red   : #b5585d;  // ring around the profile photo
 }
 
 .cv-entry__logo {
-  width: 1.5em;
-  height: 1.5em;
-  object-fit: contain;
+  width: auto;
+  height: 1.6em;
   flex: none;
 }
 
