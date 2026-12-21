@@ -108,3 +108,28 @@ $ring-red   : #b5585d;  // ring around the profile photo
 .author__urls li {
   overflow-wrap: anywhere;
 }
+
+/* More breathing room around page titles and section headings */
+.page__title {
+  margin-bottom: 1.4em;
+}
+
+.page__content h2 {
+  margin-top: 2.2em;
+  margin-bottom: 0.9em;
+}
+
+.page__content > h2:first-child {
+  margin-top: 0.5em;
+}
+
+/* Overview headings link to the filtered Projects page */
+.overview-heading a {
+  color: inherit;
+  text-decoration: none;
+
+  &:hover {
+    color: $light-red;
+    text-decoration: underline;
+  }
+}

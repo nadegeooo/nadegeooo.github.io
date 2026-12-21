@@ -5,32 +5,20 @@ permalink: /overview/
 author_profile: true
 ---
 
-My research spans three fields: molecular and cellular bioengineering, neuroscience, and artificial intelligence. Most of my projects draw on more than one.
+My research spans molecular and cellular bioengineering, neuroscience, signal processing and AI, and connects through a deep curiosity for understanding how systems break, and how we can endeavour to fix them.
 
-## Molecular and cellular bioengineering
+<h2 class="overview-heading"><a href="/portfolio/?filter=molecular">Molecular &amp; cellular</a></h2>
 
-My training is in Cellular and Molecular Biomedical Engineering. I have worked on cell adhesion and spatial proteomics with microfluidic probes, cell-based diagnosis of neuroimmune disease, insulin secretion in pancreatic islets, and plasmid design.
+I trained in both the wet lab and the theory. My coursework covered genetic engineering, immunoengineering, drug diffusion through the body (Navier–Stokes), stem cell therapies, cancer, and various other molecular and cellular interactions existing in the body. I have worked directly on projects involving cancer, diabetes, immune rejection in transplantation and Parkinson's disease. Understanding mechanisms at the molecular level is critical to developing increasingly targeted and efficient treatments for a variety of diseases.
 
-- **µQB Lab, UBC:** optimized a lysis solution for microfluidic spatial proteomics; investigated cadherin-mediated cancer cell adhesion in TGF-beta and EMT pathways.
-- **BC NeuroImmunology Lab:** cell culture and molecular assays (HEK 293T transfection, ELISA, Western blot) for Cell Based Assay diagnosis.
-- **UBC BEST Biochemical Innovations Team:** effects of quercetin on insulin secretion in pancreatic islets.
-- **Synthetic Biology Bootcamp:** engineered fluorescent protein plasmids (Gibson and Golden Gate Assembly).
+<h2 class="overview-heading"><a href="/portfolio/?filter=neuro">Neuroscience</a></h2>
 
-## Neuroscience
+My fascination for molecular interactions also instilled in me a deep curiosity for understanding how these small changes impact whole systems, more specifically within the most complex organ we have: the brain. I want to work to bridge the gap between the large-scale signals we see in EEG, MRI and other recording and imaging modalities and the molecular causes underlying them, in order to improve treatments and diagnoses of psychiatric and neurological diseases. I am also interested in understanding how behaviour can physically reshape the brain; one of the few cases in biology where structure follows function.
 
-I have studied the brain from antibodies to networks: neuroimmune diagnostics, EEG markers of interoception and neuropsychiatric disease, and fMRI network dynamics in Parkinson's disease.
+<h2 class="overview-heading"><a href="/portfolio/?filter=signal">Signal processing</a></h2>
 
-- **IRBA (M2 thesis):** heartbeat-evoked potentials as a predictor of EEG neurofeedback learning (N = 101).
-- **McKeown Lab, UBC:** rs-fMRI dynamics in Parkinson's disease patients receiving focused ultrasound at two targets.
-- **Biotrial Neuroscience:** EEG functional connectivity across MDD, Alzheimer's disease and schizophrenia clinical datasets.
-- **BC NeuroImmunology Lab:** diagnostic testing for neuron antibody receptors.
-- **M2 CNIA:** computational neuroscience and cognitive neuroscience coursework.
+Signal processing came as a by-product of working in neuroscience. My work experiences have involved analysis of EEG, ECG, fMRI and IMU data. Across these experiences, I have learned that the quality of the results depends directly on the quality of the data that goes in.
 
-## AI and machine learning
+<h2 class="overview-heading"><a href="/portfolio/?filter=ai">AI &amp; ML</a></h2>
 
-I build models of complex systems and then take them apart: deep generative models of brain dynamics, survival and Bayesian models of patient outcomes, and signal processing pipelines for neural and imaging data.
-
-- **McKeown Lab, UBC:** implemented a Koopman operator-based variational autoencoder with a Transformer encoder (BRICK), and quantified its latent control mechanism through targeted signal perturbation and variance decomposition.
-- **BC Transplant capstone:** five-stage prediction pipeline from Cox models to a Bayesian Joint Model for dynamic graft failure monitoring.
-- **Biotrial and IRBA:** EEG and ECG processing pipelines in Python.
-- **µQB Lab:** Python pipeline for cell delamination quantification from time-lapse videos (OpenCV and change-point detection).
+I became interested in AI and machine learning in September 2025, when I joined a capstone project with BC Transplant, building a prediction pipeline for dynamic graft failure monitoring. Since then my interest has only grown, through an online MIT machine learning course and now a deep learning course at Sorbonne. I am fascinated by the advances being made in current large language models, and would love to work in AI interpretability, working to understand how the weights in networks form a complex system capable of learning. Unlike in biology, where many interactions are still undiscovered and our ability to experiment is limited, AI offers a unique opportunity: every weight and activation can be observed, and any part of the network can be changed and tested directly, without the ethical limits of experimenting on the human brain.
