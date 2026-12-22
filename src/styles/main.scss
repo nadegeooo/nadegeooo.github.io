@@ -1,0 +1,31 @@
+// Site styles. The partials in ./sass come from the AcademicPages theme the
+// site used before, plus the custom "nadege" theme and layout files.
+@import
+    "sass/vendor/breakpoint/breakpoint",
+
+    "sass/themes",
+    "sass/theme/nadege_light",
+
+    "sass/include/mixins",
+    "sass/vendor/susy/susy",
+
+    "sass/layout/reset",
+    "sass/layout/base",
+
+    "sass/include/utilities",
+    "sass/layout/tables",
+    "sass/layout/buttons",
+    "sass/layout/notices",
+    "sass/layout/masthead",
+    "sass/layout/navigation",
+    "sass/layout/footer",
+    "sass/syntax",
+
+    "sass/layout/forms",
+
+    "sass/layout/page",
+    "sass/layout/archive",
+    "sass/layout/sidebar",
+    "sass/layout/projects",
+    "sass/layout/custom"
+;
