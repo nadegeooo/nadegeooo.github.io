@@ -1,0 +1,17 @@
+import { useParams } from "react-router-dom";
+import { SinglePage } from "../components/Layout";
+import { Markdown } from "../components/Markdown";
+import { getProject } from "../content";
+import { NotFound } from "./NotFound";
+
+export function Project() {
+  const { slug = "" } = useParams();
+  const project = getProject(slug);
+  if (!project) return <NotFound />;
+  return (
+    <SinglePage title={project.title} meta={project.dates}>
+      {project.image && <img src={project.image} alt="" className="project-image" />}
+      <Markdown html={project.html} />
+    </SinglePage>
+  );
+}

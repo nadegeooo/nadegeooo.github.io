@@ -1,0 +1,141 @@
+/* ==========================================================================
+   SITE CUSTOMISATIONS (Nadège)
+   ========================================================================== */
+
+$hair-red   : #6b2a2e;  // matches the hair in the profile photo
+$light-red  : #9b3b40;  // links
+$ring-red   : #b5585d;  // ring around the profile photo
+
+/* Red top menu bar (behind the name, Overview, Projects, CV) */
+.masthead,
+.masthead .greedy-nav,
+.masthead .greedy-nav > .greedy-nav__toggle {
+  background: $hair-red;
+  border-bottom: 0;
+}
+
+.masthead .visible-links,
+.masthead .visible-links li,
+.masthead__menu,
+.masthead__inner-wrap {
+  background: transparent;
+}
+
+.masthead .visible-links a {
+  color: #fff;
+
+  &:hover { color: #f3dcdc; }
+  &:before { background: #fff; }  // underline under the current page
+}
+
+.masthead .navicon,
+.masthead .navicon:before,
+.masthead .navicon:after {
+  background: #fff;
+}
+
+/* Reddish ring around the profile photo */
+.author__avatar img {
+  border: 4px solid $ring-red;
+  padding: 0;
+
+  @include breakpoint($large) {
+    padding: 0;
+    border: 4px solid $ring-red;
+  }
+}
+
+/* Every link in the same red */
+.page__content a,
+.author__urls a,
+.archive a,
+.page__footer a {
+  color: var(--global-link-color);
+
+  &:hover { color: var(--global-link-color-hover); }
+}
+
+/* Slightly smaller body text */
+.page__content,
+.archive {
+  font-size: 0.9em;
+}
+
+/* CV entries with a logo, title and dates (like the Education section) */
+.cv-entry {
+  margin: 0 0 1.4em;
+}
+
+.cv-entry__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25em 1em;
+}
+
+.cv-entry__title {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-weight: bold;
+}
+
+.cv-entry__logo {
+  width: auto;
+  height: 1.6em;
+  flex: none;
+}
+
+.cv-entry__dates {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.cv-entry p {
+  margin: 0.2em 0 0;
+}
+
+/* Let long sidebar lines (location, university) wrap instead of being cut off */
+.author__urls li {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  max-width: none;
+}
+
+.author__urls a,
+.author__urls li {
+  overflow-wrap: anywhere;
+}
+
+/* More breathing room around page titles and section headings */
+.page__title {
+  margin-bottom: 1.4em;
+}
+
+.page__content h2 {
+  margin-top: 2.2em;
+  margin-bottom: 0.9em;
+}
+
+.page__content .markdown > h2:first-child {
+  margin-top: 0.5em;
+}
+
+/* Overview headings link to the filtered Projects page */
+.overview-heading a {
+  color: inherit;
+  text-decoration: none;
+
+  &:hover {
+    color: $light-red;
+    text-decoration: underline;
+  }
+}
+
+/* Link from a CV role to its project page */
+.cv-project-link {
+  margin: -0.6em 0 1.4em;
+  font-size: 0.9em;
+}
