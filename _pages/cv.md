@@ -48,11 +48,15 @@ Research Experience
 * Investigating whether heartbeat-evoked potentials (HEPs), an EEG marker of cardiac interoception, distinguish neurofeedback learners from non-learners in a double-blind, placebo-controlled EEG neurofeedback study (N = 101).
 * Developing an HEP processing pipeline in Python: EEG artifact correction, ECG R-peak detection, R-peak-locked epoching, and cardiac field artifact control, with surrogate-heartbeat quality control.
 
+<p class="cv-project-link"><a href="/portfolio/2026-11-01-hep-neurofeedback/">→ Project page</a></p>
+
 **Computational Neuroscience Research Intern** · *Jun 2026 – Aug 2026*  
 [McKeown Lab, UBC](https://mckeownlab.ca/) · Vancouver, Canada
 * Implemented a Koopman operator-based variational autoencoder with a Transformer encoder ([BRICK](https://pmc.ncbi.nlm.nih.gov/articles/PMC12628071/)) from its published formulation, to model rs-fMRI dynamics in 19 Parkinson's disease patients receiving Low-Intensity Focused Ultrasound (LIFUS) at two targets (VIM, zona incerta).
 * Quantified the model's latent control mechanism through targeted signal perturbation and variance decomposition, then validated the model's learned connectivity structure against independent neuroanatomical literature.
 * Identified an order-dependent priming effect in brain network dynamics, where the first LIFUS treatment altered the brain's response to a subsequent treatment. Distinct neural signatures for each stimulation target were consistent with leading theoretical models of Parkinsonian tremor.
+
+<p class="cv-project-link"><a href="/portfolio/2026-06-01-lifus-brain-dynamics/">→ Project page</a></p>
 
 **Neuroscience Data Analyst** · *Jun 2025 – Aug 2025*  
 [Biotrial Neuroscience](https://www.biotrial.com/solutions-services/corelab/) · Rennes, France
@@ -60,12 +64,16 @@ Research Experience
 * Evaluated trade-offs between high-density (64-ch) and clinical-grade (32-ch) EEG systems. Determined that lower electrode count inflated connectivity values but preserved temporal trends, informing future study design.
 * Conducted mathematical review of functional connectivity metrics (coherence, PLI, wPLI, PLV) to evaluate vulnerability to volume conduction, lag sensitivity, and statistical reliability; findings informed selection of optimal metrics for streamlined analysis pipeline.
 
+<p class="cv-project-link"><a href="/portfolio/2025-06-01-eeg-connectivity/">→ Project page</a></p>
+
 **Microfluidics Research Intern** · *May 2023 – Sept 2024*  
 [Laboratory of Microtechnologies for Quantitative Biomedicine (µQB)](https://www.micro-qb.org/) · Vancouver, Canada
 * Optimized biochemical lysis solution for microfluidic probe (chemical composition, time-of-lysis, end concentration, mass spectrometry compatibility) to enable spatial proteomic analysis of adherent cell subpopulations.
 * Investigated cadherin-mediated pancreatic, breast, and prostate cancer cell adhesion strength via substrate coatings (collagen, fibronectin, serum) in TGF-beta signaling and epithelial-to-mesenchymal (EMT) pathways.
 * Presented research at the UBC SBME Symposium and delivered flash presentation to 100+ attendees at CBR/LSI Research Day. Fielded technical questions from researchers and faculty on design rationale and future applications.
 * Created impact summaries for successful grant proposals, and co-designed the laboratory website.
+
+<p class="cv-project-link"><a href="/portfolio/2023-05-01-cell-2-spec/">→ Project page</a></p>
 
 **Laboratory Technician** · *May 2021 – Sept 2021, Apr 2022 – Sept 2022*  
 [BC NeuroImmunology Lab](https://bcneuro.ca/) · Vancouver, Canada
@@ -85,10 +93,7 @@ Technical Projects
 * Designed a five-stage prediction pipeline spanning pre-operative risk assessment (Cox), post-transplant eGFR trajectory modeling (spline + LME), baseline and time-varying Cox survival models, and a Bayesian Joint Model (JMbayes2) for dynamic graft failure monitoring.
 * Built a clinician-facing dashboard for patient risk visualization and trend analysis for pilot implementation at the University of British Columbia Hospital.
 
-**Plasmid Design and Construction** · Synthetic Biology Bootcamp (BMEG 400H) · *Aug 2024*
-* Engineered fluorescent protein plasmids to study subcellular localization in HCT-116 mammalian cells.
-* Executed molecular cloning workflow (PCR amplification, Gibson Assembly, Golden Gate Assembly) and performed wetlab validation through gel electrophoresis and spectrophotometry.
-* Utilized NIH BLAST and Benchling tools to select a target gene and design an optimized plasmid cloning strategy, including construct layout and restriction site selection.
+<p class="cv-project-link"><a href="/portfolio/2025-09-01-transplant-trajectories/">→ Project page</a></p>
 
 Leadership
 ======

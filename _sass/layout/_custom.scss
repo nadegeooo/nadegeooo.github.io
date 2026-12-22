@@ -133,3 +133,9 @@ $ring-red   : #b5585d;  // ring around the profile photo
     text-decoration: underline;
   }
 }
+
+/* Link from a CV role to its project page */
+.cv-project-link {
+  margin: -0.6em 0 1.4em;
+  font-size: 0.9em;
+}
