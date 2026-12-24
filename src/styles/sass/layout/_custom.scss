@@ -139,3 +139,13 @@ $ring-red   : #b5585d;  // ring around the profile photo
   margin: -0.6em 0 1.4em;
   font-size: 0.9em;
 }
+
+/* "Under construction" note on project pages with no write-up yet */
+.notice.under-construction {
+  margin-top: 1.5em;
+  font-size: 0.9em;
+  color: #6b2a2e;
+  background: #f3e7e3;
+  border-radius: 8px;
+  box-shadow: none;
+}
