@@ -22,7 +22,6 @@ keywords: "Koopman operator, variational autoencoder, Transformer, rs-fMRI, low-
 ## What I found
 
 
-## What broke and what I learned
 
 
 <!--

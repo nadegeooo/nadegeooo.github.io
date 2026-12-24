@@ -53,9 +53,7 @@ After another round of transformation, expansion and mini-prep, we ran quality c
 
 Plasmid construction and transfection were successful for devices A and B, and unsuccessful for C, likely an issue with the plasmid. The negative control worked and showed no fluorescence. MNDU3 + NeonGreen + NLS showed consistent brightness throughout, and its brightness depended on the concentration of plasmid DNA. hEF1α + TagBFP + Tubulin showed brightness at 600 ng, but very little at 200 ng or 100 ng, which suggests a DNA concentration dependent relationship. MNDU3 + mKate2 + ERT did not show any fluorescence, not even on the positive control.
 
-## What broke and what I learned
-
-The gels did not always agree with the simulation. The NcoI cut site on MNDU3 + mKate2 + ERT did not show up as the right line, and the ApaLI digest of MNDU3 + NeonGreen + NLS came out looking exactly the same as hEF1α + TagBFP + Tubulin, which may mean the wrong sample was run. Reading a gel against a Benchling prediction, rather than on its own, is what made those problems visible at all.
+The gels did not always agree with the simulation: the NcoI cut site on MNDU3 + mKate2 + ERT did not show up as the right line, and the ApaLI digest of MNDU3 + NeonGreen + NLS came out looking exactly the same as hEF1α + TagBFP + Tubulin, which may mean the wrong sample was run.
 
 The next steps we proposed were to fine-tune the promoter elements to further enhance expression levels, to remake plasmid C and find out whether the failure was a one-time issue or something incompatible in the process, and to use hEF1α as the promoter in all cases, since it seemed to work best.
 

@@ -22,7 +22,6 @@ keywords: "heartbeat-evoked potentials, interoception, EEG neurofeedback, ECG R-
 ## What I found
 
 
-## What broke and what I learned
 
 
 <!--

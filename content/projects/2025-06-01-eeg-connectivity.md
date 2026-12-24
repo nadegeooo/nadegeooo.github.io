@@ -22,7 +22,6 @@ keywords: "EEG, functional connectivity, coherence, PLI, wPLI, PLV, volume condu
 ## What I found
 
 
-## What broke and what I learned
 
 
 <!--

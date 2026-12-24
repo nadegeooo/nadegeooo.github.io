@@ -22,7 +22,6 @@ keywords: "pancreatic islets, insulin secretion, quercetin, ELISA, project manag
 ## What I found
 
 
-## What broke and what I learned
 
 
 <!--
