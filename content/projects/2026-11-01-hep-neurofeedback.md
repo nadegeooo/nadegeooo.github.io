@@ -1,6 +1,8 @@
 ---
 title: "Heartbeat-evoked potentials and neurofeedback learning"
 date: 2026-11-01
+role: "Master’s thesis · IRBA"
+place: "Brétigny-sur-Orge, France"
 dates: "Nov 2026 – present"
 filters: ["Neuro", "Signal processing"]
 excerpt: "Master's thesis at IRBA on whether an EEG marker of cardiac interoception predicts neurofeedback learning."

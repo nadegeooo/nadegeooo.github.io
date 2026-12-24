@@ -1,6 +1,8 @@
 ---
 title: "Plasmid design and construction"
 date: 2024-08-01
+role: "Synthetic Biology Bootcamp · UBC"
+place: "Vancouver, Canada"
 dates: "Aug 2024"
 filters: ["Molecular & cellular"]
 excerpt: "Synthetic Biology Bootcamp: engineering fluorescent protein plasmids for subcellular localization."

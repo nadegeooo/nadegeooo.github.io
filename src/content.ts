@@ -18,9 +18,11 @@ export interface Project {
   title: string;
   date: string;
   dates?: string;
+  role?: string;
+  place?: string;
   filters: string[];
   excerpt: string;
-  keywords?: string;
+  keywords: string[];
   image?: string;
   teaser?: string;
   html: string;
@@ -38,9 +40,11 @@ function toProject(path: string, { data, html }: MdModule): Project {
     title: curly(str(data.title)) ?? slug,
     date: str(data.date) ?? "",
     dates: str(data.dates),
+    role: str(data.role),
+    place: str(data.place),
     filters: Array.isArray(data.filters) ? data.filters.map(String) : [],
     excerpt: curly(str(data.excerpt)) ?? "",
-    keywords: str(data.keywords),
+    keywords: (str(data.keywords) ?? "").split(",").map((k) => k.trim()).filter(Boolean),
     image: str(data.image),
     teaser: str(data.teaser) ?? str(data.image),
     html,

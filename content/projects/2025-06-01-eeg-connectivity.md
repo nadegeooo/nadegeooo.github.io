@@ -1,6 +1,8 @@
 ---
 title: "EEG functional connectivity in neuropsychiatric clinical trials"
 date: 2025-06-01
+role: "Data analyst · Biotrial"
+place: "Rennes, France"
 dates: "Jun 2025 – Aug 2025"
 filters: ["Neuro", "Signal processing"]
 excerpt: "EEG connectivity analysis across depression, Alzheimer's and schizophrenia datasets at Biotrial."
