@@ -22,7 +22,6 @@ keywords: "survival analysis, Cox models, linear mixed-effects models, Bayesian 
 ## What I found
 
 
-## What broke and what I learned
 
 
 <!--
