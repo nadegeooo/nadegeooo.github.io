@@ -1,6 +1,8 @@
 ---
 title: "Brain dynamics after focused ultrasound in Parkinson's disease"
 date: 2026-06-01
+role: "Research intern · McKeown Lab, UBC"
+place: "Vancouver, Canada"
 dates: "Jun 2026 – Aug 2026"
 filters: ["Neuro", "AI & ML"]
 excerpt: "A Koopman VAE with a Transformer encoder, implemented from scratch, to model rs-fMRI dynamics after focused ultrasound."

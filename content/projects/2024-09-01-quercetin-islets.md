@@ -1,6 +1,8 @@
 ---
 title: "Quercetin and insulin secretion in pancreatic islets"
 date: 2024-09-01
+role: "Project manager · UBC BEST BIT"
+place: "Vancouver, Canada"
 dates: "Sept 2024 – Apr 2026"
 filters: ["Molecular & cellular"]
 excerpt: "Project Manager of the UBC BEST Biochemical Innovations Team, studying quercetin's effect on insulin secretion."

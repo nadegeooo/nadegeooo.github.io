@@ -1,6 +1,8 @@
 ---
 title: "Transplant patient trajectory modeling"
 date: 2025-09-01
+role: "Capstone · BC Transplant"
+place: "Vancouver, Canada"
 dates: "Sept 2025 – May 2026"
 filters: ["AI & ML"]
 excerpt: "Capstone with BC Transplant: predicting kidney graft outcomes with survival and Bayesian joint models."
