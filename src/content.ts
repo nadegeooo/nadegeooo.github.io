@@ -25,7 +25,31 @@ export interface Project {
   keywords: string[];
   image?: string;
   teaser?: string;
+  gallery: Slide[];
   html: string;
+}
+
+// One slide of a project's photo slideshow (front matter `gallery:`).
+export interface Slide {
+  src: string;
+  caption?: string;
+  video?: boolean;
+  poster?: string;
+}
+
+function toGallery(value: unknown): Slide[] {
+  if (!Array.isArray(value)) return [];
+  return value.flatMap((item) => {
+    const s = item as Record<string, unknown>;
+    const src = str(s?.src);
+    if (!src) return [];
+    return [{
+      src,
+      caption: curly(str(s.caption)),
+      video: s.video === true || /\.(mp4|webm)$/i.test(src),
+      poster: str(s.poster),
+    }];
+  });
 }
 
 const str = (v: unknown) => (v === undefined || v === null ? undefined : String(v));
@@ -35,6 +59,7 @@ const curly = (text: string | undefined) => text?.replace(/(\w)'(\w)/g, "$1\u201
 
 function toProject(path: string, { data, html }: MdModule): Project {
   const slug = path.split("/").pop()!.replace(/\.md$/, "");
+  const gallery = toGallery(data.gallery);
   return {
     slug,
     title: curly(str(data.title)) ?? slug,
@@ -46,7 +71,8 @@ function toProject(path: string, { data, html }: MdModule): Project {
     excerpt: curly(str(data.excerpt)) ?? "",
     keywords: (str(data.keywords) ?? "").split(",").map((k) => k.trim()).filter(Boolean),
     image: str(data.image),
-    teaser: str(data.teaser) ?? str(data.image),
+    teaser: str(data.teaser) ?? str(data.image) ?? gallery.find((g) => !g.video)?.src,
+    gallery,
     html,
   };
 }
