@@ -39,8 +39,11 @@ export function Masthead() {
     return () => window.removeEventListener("resize", measure);
   }, []);
 
-  // The current page's menu item is shown in bold, as before.
+  // The current section's menu item is shown in bold, as before. A project
+  // page sits under /portfolio/, so "Projects" is highlighted there too, but
+  // only the item for the exact page is made unclickable (see _masthead.scss).
   const isCurrent = (url: string) => location.pathname.startsWith(url);
+  const isThisPage = (url: string) => location.pathname === url;
 
   const shown = site.nav.slice(0, visibleCount);
   const hidden = site.nav.slice(visibleCount);
@@ -51,11 +54,16 @@ export function Masthead() {
         <div className="masthead__menu">
           <nav id="site-nav" className="greedy-nav" ref={navRef}>
             <ul className="visible-links" ref={linksRef}>
-              <li className={`masthead__menu-item masthead__menu-item--lg persist${location.pathname === "/" ? " selected" : ""}`}>
+              <li className={`masthead__menu-item masthead__menu-item--lg persist${location.pathname === "/" ? " selected this-page" : ""}`}>
                 <NavLink to="/" end>{site.title}</NavLink>
               </li>
               {shown.map((item) => (
-                <li className={`masthead__menu-item${isCurrent(item.url) ? " selected" : ""}`} key={item.url}>
+                <li
+                  className={`masthead__menu-item${isCurrent(item.url) ? " selected" : ""}${
+                    isThisPage(item.url) ? " this-page" : ""
+                  }`}
+                  key={item.url}
+                >
                   <NavLink to={item.url}>{item.title}</NavLink>
                 </li>
               ))}

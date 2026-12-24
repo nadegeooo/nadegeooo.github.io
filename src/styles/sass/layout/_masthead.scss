@@ -70,8 +70,13 @@
   color: var(--global-text-color);
   font-weight: 700;
   border-bottom: 2px solid var(--global-text-color);
-  pointer-events: none; /* Move this here */
-  cursor: default; /* Move this here too */
+}
+
+/* Only the link to the page you are already on is inert. On a project page
+   "Projects" stays highlighted but still takes you back to the list. */
+.masthead__menu-item.selected.this-page a {
+  pointer-events: none;
+  cursor: default;
 }
 
 .masthead__menu-item.selected a:hover {
