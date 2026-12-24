@@ -16,6 +16,22 @@ const processor = unified()
   .use(rehypeRaw)
   .use(rehypeStringify);
 
+// Drops notes left in HTML comments, then any heading with nothing under it
+// before the next heading of the same or higher level (or the end), so an
+// unfinished project page shows only the parts that have been written.
+export function hideEmptySections(html: string): string {
+  let out = html.replace(/<!--[\s\S]*?-->/g, "");
+  const empty = /<h([1-6])\b[^>]*>[\s\S]*?<\/h\1>\s*(?=<h([1-6])\b|$)/g;
+  let prev;
+  do {
+    prev = out;
+    out = out.replace(empty, (match, level: string, next?: string) =>
+      next === undefined || Number(next) <= Number(level) ? "" : match,
+    );
+  } while (out !== prev);
+  return out.trim();
+}
+
 // Turns each Markdown file into a module exporting its front matter and
 // rendered HTML, so the site doesn't ship a Markdown parser to visitors.
 export function markdown(): Plugin {
@@ -26,7 +42,7 @@ export function markdown(): Plugin {
       const match = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/.exec(code);
       const data = match ? (parseYaml(match[1]) ?? {}) : {};
       const body = match ? match[2] : code;
-      const html = String(await processor.process(body));
+      const html = hideEmptySections(String(await processor.process(body)));
       return {
         code: `export const data = ${JSON.stringify(data)};\nexport const html = ${JSON.stringify(html)};\n`,
         map: null,

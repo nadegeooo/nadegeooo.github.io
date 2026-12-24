@@ -12,6 +12,12 @@ export function Project() {
     <SinglePage title={project.title} meta={project.dates}>
       {project.image && <img src={project.image} alt="" className="project-image" />}
       <Markdown html={project.html} />
+      {/* No written sections yet (only the keywords line is left). */}
+      {!/<h[2-6]\b/.test(project.html) && (
+        <p className="notice under-construction">
+          This page is under construction. A full write-up is coming soon.
+        </p>
+      )}
     </SinglePage>
   );
 }
