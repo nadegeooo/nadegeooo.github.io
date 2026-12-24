@@ -10,7 +10,7 @@ keywords: "molecular cloning, PCR, Gibson Assembly, Golden Gate Assembly, MoClo,
 # Photo slideshow: shown in this order, each with its caption.
 gallery:
   - src: /images/projects/plasmid-design/level0-map.png
-    caption: "The Level 0 plasmid I designed in Benchling: the human SMAD4 coding sequence joined to a spectinomycin backbone by Gibson assembly, with BsaI sites just outside the gene so the part is MoClo compatible."
+    caption: "The Level 0 plasmid design in Benchling: the human SMAD4 coding sequence joined to a spectinomycin backbone by Gibson assembly, with BsaI sites just outside the gene so the part is MoClo compatible."
   - src: /images/projects/plasmid-design/backbone-map.png
     caption: "The pJCS_1 backbone. Primers with 15 bp overhangs amplified the region carrying the spectinomycin resistance gene and the ColE1 origin."
   - src: /images/projects/plasmid-design/simulated-digest.png
@@ -20,7 +20,7 @@ gallery:
   - src: /images/projects/plasmid-design/gel-sybrsafe.jpg
     caption: "The same gel after SYBR Safe incubation."
   - src: /images/projects/plasmid-design/spectrophotometry.jpg
-    caption: "Spectrophotometry quality control. A260/A280 around 1.9 meant about twice as much DNA as protein or contaminants, and gave us the DNA concentration for transfection."
+    caption: "Spectrophotometry quality control. A260/A280 around 1.9 meant about twice as much DNA as protein or contaminants, and gave the DNA concentration for transfection."
   - src: /images/projects/plasmid-design/cells-tagbfp.jpg
     caption: "HCT-116 cells transfected with 600 ng of device A, hEF1α + TagBFP + Tubulin."
   - src: /images/projects/plasmid-design/cells-neongreen.jpg
@@ -45,7 +45,7 @@ We expected blue fluorescence in the cytoplasm, bound to the microtubules which 
 
 The course started with a design exercise. I chose Smad4, an intracellular protein that acts both as a transcription factor and as a signal transducer in the TGF-β pathway, and whose role in epithelial-to-mesenchymal transition is still contradictory in the literature. I found a human Smad4 plasmid on Addgene, imported it into Benchling, located the coding sequence by translating it and comparing it with the UniProt entry, and confirmed it with a 100% match on NCBI BLAST. I checked that no BsaI cut site fell inside the gene, designed primers out to a melting temperature of about 60 °C, and added 15 bp overhangs to the backbone primers so the two PCR products would merge during Gibson assembly. The simulated assembly gave a 3913 bp plasmid with the gene flanked by BsaI sites, making it compatible with the MoClo system, and a virtual digest confirmed the two expected bands.
 
-In the lab we then built three real devices. Each started as a Level 0 plasmid: PCR of the fluorescent protein and the localization tag with Gibson-compatible primers, quality control by gel electrophoresis, gel extraction, and a Gibson reaction with a DpnI digest to combine the fluorescent protein with its localization tag. Each Level 0 plasmid was transformed into bacteria, expanded, mini-prepped and checked again on a gel. Golden Gate assembly then combined backbone, insulator, promoter, 5′ UTR, 3′ UTR, terminator and gene into the Level 1 devices: hEF1α + TagBFP + Tubulin, MNDU3 + NeonGreen + NLS, and MNDU3 + mKate2 + ERT.
+The lab work that followed was done as a team, building three real devices. Each started as a Level 0 plasmid: PCR of the fluorescent protein and the localization tag with Gibson-compatible primers, quality control by gel electrophoresis, gel extraction, and a Gibson reaction with a DpnI digest to combine the fluorescent protein with its localization tag. Each Level 0 plasmid was transformed into bacteria, expanded, mini-prepped and checked again on a gel. Golden Gate assembly then combined backbone, insulator, promoter, 5′ UTR, 3′ UTR, terminator and gene into the Level 1 devices: hEF1α + TagBFP + Tubulin, MNDU3 + NeonGreen + NLS, and MNDU3 + mKate2 + ERT.
 
 After another round of transformation, expansion and mini-prep, we ran quality control by spectrophotometry and gel electrophoresis, then transfected HCT-116 cells with three positive controls, one negative control and three test cases, at different amounts and at ratios of 1:1:1, 4:1:1 and 1:4:1.
 
