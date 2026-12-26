@@ -15,10 +15,8 @@ gallery:
     caption: "A developed insulin ELISA plate, read on the plate reader in the Johnson Lab."
   - src: /images/projects/quercetin-islets/bench.jpg
     caption: "Setting up a treatment at the bench."
-  - src: /images/projects/quercetin-islets/team-earlier.jpg
-    caption: "The Biochemical Innovations Team."
   - src: /images/projects/quercetin-islets/team-later.jpg
-    caption: "The team the following year."
+    caption: "The Biochemical Innovations Team."
 ---
 
 **Keywords:** pancreatic islets, insulin secretion, quercetin, polyphenols, hyperinsulinemia, ELISA, project management, mentoring
