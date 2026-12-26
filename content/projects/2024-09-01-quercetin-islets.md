@@ -25,11 +25,13 @@ gallery:
 
 ## The question
 
-The usual account of type 2 diabetes runs obesity → insulin resistance → compensatory insulin hypersecretion. Work from the Johnson Lab at UBC argues the arrow can point the other way: basal insulin hypersecretion can come before insulin resistance, and before obesity, which would make elevated insulin itself a thing worth lowering rather than only a symptom to read.
+There is an old wives' tale that cinnamon helps with diabetes. Sometimes there is truth to these, and that is what we wanted to test.
 
-That framing is what made quercetin interesting to us. Quercetin is a dietary polyphenol, and if a polyphenol could mildly reduce how much insulin islets secrete, it would be a very low-risk way to test the idea. So we asked a narrow version of the question: **does quercetin change how much insulin human pancreatic islets secrete, and does the effect depend on glucose?**
+The team started on cinnamon polyphenols and insulin resistance, with an adipocyte culture stage that COVID-19 stopped before it began. When the project moved to pancreatic islets with the Johnson Lab at UBC, we carried one of cinnamon's polyphenols with us. Quercetin had the most documented preclinical effect, and biochemical properties distinct enough to be worth isolating from the rest of the spice. Almost all of that earlier work was done in mice, so what we wanted was the same question asked of human tissue.
 
-The team came to quercetin by way of cinnamon. We had been studying cinnamon polyphenols for insulin resistance, with an adipocyte culture stage that COVID-19 stopped before it started, and when the project moved to pancreatic islets with the Johnson Lab we carried one of cinnamon's polyphenols with us. Quercetin had the most documented preclinical effect and biochemical properties distinct enough to be worth isolating. Almost all of that earlier work was in mice, so what we wanted was the same question asked of human tissue.
+Islets turned out to be a good place to ask it. The usual account of type 2 diabetes runs obesity → insulin resistance → compensatory insulin hypersecretion, but work from the Johnson Lab argues the arrow can point the other way: basal insulin hypersecretion can come before insulin resistance, and even before obesity. That would make elevated insulin something to lower rather than a symptom to read off. A dietary polyphenol that mildly changed how much insulin islets secrete would be a very low-risk way to test the idea.
+
+So we asked a narrow version of the question: **does quercetin change how much insulin human pancreatic islets secrete, and does the effect depend on glucose?**
 
 ## What I did
 
