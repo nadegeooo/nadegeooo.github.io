@@ -93,6 +93,8 @@ Leadership
 * Conducted islet picking, quercetin treatments and ELISAs on patient samples. Refined standard operating procedures.
 * Mentored 7 junior team members on lab protocols and experimental design. Conducted resume, cover letter and poster design and presentation workshops to prepare cohort for internships and research conferences.
 
+<p class="cv-project-link"><a href="/portfolio/2024-09-01-quercetin-islets/">→ Project page</a></p>
+
 Technical Skills
 ======
 
