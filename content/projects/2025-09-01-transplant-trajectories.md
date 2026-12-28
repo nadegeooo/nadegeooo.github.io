@@ -7,8 +7,24 @@ dates: "Sept 2025 – May 2026"
 filters: ["AI & ML"]
 excerpt: "Capstone with BC Transplant: predicting kidney graft outcomes with survival and Bayesian joint models."
 keywords: "survival analysis, Cox models, linear mixed-effects models, Bayesian joint models (JMbayes2), decision trees, eGFR, kidney transplant, R"
-# To add an image: put it in public/images/projects/ and remove the # below.
-# image: /images/projects/transplant-trajectories.jpg
+# Photo slideshow: shown in this order, each with its caption.
+gallery:
+  - src: /images/projects/transplant-trajectories/team-poster.jpg
+    caption: "The capstone team at the poster session, with the clinician dashboard running beside the poster."
+  - src: /images/projects/transplant-trajectories/poster.jpg
+    caption: "Capstone poster: Kidney Graft Failure Trajectory, An ML Approach."
+  - src: /images/projects/transplant-trajectories/five-stage.jpg
+    caption: "The five-stage pipeline, from a pre-operative Cox model to a time-varying Cox model that updates as new data arrives."
+  - src: /images/projects/transplant-trajectories/pipeline.jpg
+    caption: "What each stage models, what it takes in and what it passes to the next stage."
+  - src: /images/projects/transplant-trajectories/forecast-egfr.jpg
+    caption: "Avoiding peeking: eGFR clinically determines graft failure, so near-term values were replaced with a linear mixed-effects forecast."
+  - src: /images/projects/transplant-trajectories/hazard-ratios.jpg
+    caption: "Hazard ratios from the baseline model across 2,700 patients."
+  - src: /images/projects/transplant-trajectories/stratification.jpg
+    caption: "Graft survival by predicted risk group, with the number at risk underneath."
+  - src: /images/projects/transplant-trajectories/dashboard.jpg
+    caption: "The clinician-facing dashboard: a patient's risk category, predicted graft survival curve and model output."
 ---
 
 **Keywords:** survival analysis, Cox models, linear mixed-effects models, Bayesian joint models (JMbayes2), decision trees, eGFR, kidney transplant, R
