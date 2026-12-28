@@ -37,7 +37,7 @@ Analyzed EEG functional connectivity across three neuropsychiatric clinical data
 
 Conducted a mathematical review of the connectivity metrics (coherence, PLI, wPLI, PLV) to evaluate vulnerability to volume conduction, lag sensitivity and statistical reliability. The findings informed the selection of optimal metrics for a streamlined analysis pipeline. That meant working through the Fourier transform and the Morlet wavelet underneath them, not just reading off the definitions.
 
-Evaluated trade-offs between high-density (64-channel) and clinical-grade (32-channel) EEG systems. The same recordings were re-run with the extra channels removed, so the two set-ups were compared on identical data and not on different patients. Agreement was tested with paired t-tests on absolute values and on slopes, and with Bland-Altman plots. A montage diagram was drawn to make clear which electrodes were kept and which were removed.
+Evaluated trade-offs between high-density (56-channel) and clinical-grade (28-channel) EEG systems. The same recordings were re-run with the extra channels removed, so the two set-ups were compared on identical data and not on different patients. Agreement was tested with paired t-tests on absolute values and on slopes, and with Bland-Altman plots. A montage diagram was drawn to make clear which electrodes were kept and which were removed.
 
 Preprocessing and source reconstruction in BESA Research, segmentation into 2-second epochs, then the metrics in BESA Connectivity.
 
