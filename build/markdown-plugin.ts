@@ -21,7 +21,10 @@ const processor = unified()
 // unfinished project page shows only the parts that have been written.
 export function hideEmptySections(html: string): string {
   let out = html.replace(/<!--[\s\S]*?-->/g, "");
-  const empty = /<h([1-6])\b[^>]*>[\s\S]*?<\/h\1>\s*(?=<h([1-6])\b|$)/g;
+  // The heading's own text may not contain a closing tag of the same level,
+  // otherwise a lazy match would stretch across a written section to reach the
+  // next heading and delete that section with it.
+  const empty = /<h([1-6])\b[^>]*>(?:(?!<\/h\1>)[\s\S])*<\/h\1>\s*(?=<h([1-6])\b|$)/g;
   let prev;
   do {
     prev = out;
