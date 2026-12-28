@@ -5,7 +5,7 @@ role: "Project manager · UBC BEST BIT"
 place: "Vancouver, Canada"
 dates: "Sept 2024 – Apr 2026"
 filters: ["Molecular & cellular"]
-excerpt: "Project Manager of the UBC BEST Biochemical Innovations Team, studying quercetin's effect on insulin secretion."
+excerpt: "Project Manager of the UBC BEST Biochemical Innovations Team, studying quercetin's (a cinnamon polyphenol) effect on insulin secretion within pancreatic islets."
 keywords: "pancreatic islets, insulin secretion, quercetin, polyphenols, hyperinsulinemia, ELISA, project management, mentoring"
 # Photo slideshow: shown in this order, each with its caption.
 gallery:

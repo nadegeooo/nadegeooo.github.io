@@ -5,7 +5,7 @@ role: "Master’s thesis · IRBA"
 place: "Brétigny-sur-Orge, France"
 dates: "Nov 2026 – present"
 filters: ["Neuro", "Signal processing"]
-excerpt: "Master's thesis at IRBA on whether an EEG marker of cardiac interoception predicts neurofeedback learning."
+excerpt: "Master's thesis at IRBA studying whether HEP (an EEG marker of cardiac interoception) predicts neurofeedback learning efficiency."
 keywords: "heartbeat-evoked potentials, interoception, EEG neurofeedback, ECG R-peak detection, cardiac field artifact, cluster-based permutation statistics, MNE-Python"
 # To add an image: put it in public/images/projects/ and remove the # below.
 # image: /images/projects/hep-neurofeedback.jpg

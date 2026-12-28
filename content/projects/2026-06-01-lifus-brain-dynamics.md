@@ -5,7 +5,7 @@ role: "Research intern · McKeown Lab, UBC"
 place: "Vancouver, Canada"
 dates: "Jun 2026 – Aug 2026"
 filters: ["Neuro", "AI & ML"]
-excerpt: "A Koopman VAE with a Transformer encoder, implemented from scratch, to model rs-fMRI dynamics after focused ultrasound."
+excerpt: "Modeled rs-fMRI dynamics in Parkinson tremor patients following focused ultrasound treatments using a Koopman VAE with a Transformer encoder."
 keywords: "Koopman operator, variational autoencoder, Transformer, rs-fMRI, low-intensity focused ultrasound, Parkinson's disease, perturbation analysis, PyTorch"
 # Photo slideshow: shown in this order, each with its caption.
 gallery:

@@ -5,7 +5,7 @@ role: "Synthetic Biology Intensive (BMEG 426) · UBC"
 place: "Vancouver, Canada"
 dates: "Aug 2024"
 filters: ["Molecular & cellular"]
-excerpt: "Building a small library of plasmids that send fluorescent proteins to chosen compartments of mammalian cells."
+excerpt: "Developed three genetic devices through Gibson and Golden Gate assembly for the expression of localized fluorescent proteins in HCT-116 cells."
 keywords: "molecular cloning, PCR, Gibson Assembly, Golden Gate Assembly, MoClo, fluorescent proteins, subcellular localization, HCT-116, Benchling"
 # Photo slideshow: shown in this order, each with its caption.
 gallery:

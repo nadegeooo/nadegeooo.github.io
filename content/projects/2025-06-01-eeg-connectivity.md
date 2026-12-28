@@ -5,7 +5,7 @@ role: "Data analyst · Biotrial"
 place: "Rennes, France"
 dates: "Jun 2025 – Aug 2025"
 filters: ["Neuro", "Signal processing"]
-excerpt: "EEG connectivity analysis across depression, Alzheimer's and schizophrenia datasets at Biotrial."
+excerpt: "Studied EEG connectivity across depression, Alzheimer's and schizophrenia datasets within a clinical trials context (Biotrial)."
 keywords: "EEG, functional connectivity, coherence, PLI, wPLI, PLV, volume conduction, Bland-Altman, BESA, depression, Alzheimer's disease, schizophrenia"
 # Photo slideshow: shown in this order, each with its caption.
 gallery:
