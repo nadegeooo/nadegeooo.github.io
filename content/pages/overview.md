@@ -1,5 +1,5 @@
 ---
-title: "Overview"
+title: "Research interests"
 ---
 My research spans molecular and cellular bioengineering, neuroscience, signal processing and AI, and connects through a deep curiosity for understanding how systems break, and how we can endeavour to fix them.
 

@@ -12,7 +12,7 @@ export const site = {
     linkedin: "nadege-oger",
   },
   nav: [
-    { title: "Overview", url: "/overview/" },
+    { title: "Research interests", url: "/overview/" },
     { title: "Projects", url: "/portfolio/" },
     { title: "CV", url: "/cv/" },
   ],
