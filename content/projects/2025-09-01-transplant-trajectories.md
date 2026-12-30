@@ -1,5 +1,5 @@
 ---
-title: "Transplant patient trajectory modeling"
+title: "Kidney transplant trajectory modeling"
 date: 2025-09-01
 role: "Capstone · BC Transplant"
 place: "Vancouver, Canada"
