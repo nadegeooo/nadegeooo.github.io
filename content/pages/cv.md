@@ -85,6 +85,14 @@ Technical Projects
 
 <p class="cv-project-link"><a href="/portfolio/2025-09-01-transplant-trajectories/">→ Project page</a></p>
 
+**Ski Tech Startup** · New Venture Design (APSC 486) · *Sept 2025 – May 2026*
+* Co-founded early stage ski-tech startup with a cross-disciplinary team, developing a wearable IMU-based performance tracking device for recreational and competitive freestyle skiers.
+* Developed Python data-processing pipeline including ESKF filter for orientation estimation and quaternion-based motion tracking, and feature extraction using a 1D CNN with logistic regression classifier for ski trick recognition.
+* Conducted end-to-end market analysis: B2C market sizing, customer validation interviews, decision-network mapping, competitor benchmarking, revenue and pricing evaluation, technical feasibility review, and patent landscape search.
+* Represented SKADI at pitch competitions, refining investor-facing narrative and product positioning based on feedback.
+
+<p class="cv-project-link"><a href="/portfolio/2025-09-02-skadi/">→ Project page</a></p>
+
 Leadership
 ======
 
