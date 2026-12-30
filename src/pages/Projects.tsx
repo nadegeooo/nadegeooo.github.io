@@ -8,7 +8,7 @@ import { projectFilters } from "../site";
 // row shows that project's image, keywords and summary in the panel on the
 // right (or under the row on a narrow screen). Picking a filter moves the
 // matching projects to the top, and the rows slide to their new places. The
-// chosen filter is kept in the address (?filter=neuro) so Overview headings
+// chosen filter is kept in the address (?filter=neuro) so Research interests headings
 // can link straight to it.
 export function Projects() {
   const [params, setParams] = useSearchParams();
