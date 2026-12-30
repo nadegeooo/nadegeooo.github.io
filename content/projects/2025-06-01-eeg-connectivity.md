@@ -27,29 +27,25 @@ gallery:
 
 ## The question
 
-Clinical trials lean on EEG for its millisecond resolution, its portability and its low cost. At Biotrial, a contract research organisation hired by pharma companies to run their trials, the standard set-up was a 56-electrode cap. Those take a long time to fit and are uncomfortable for a patient who comes back for repeated sessions. A clinical-grade 28-electrode cap is faster and easier to sit through, but that only helps if the numbers still mean the same thing.
-
-Functional connectivity asks whether distant regions co-activate, and that was the focus here. Underneath it sits a second question: which metric? Coherence, PLV, PLI and wPLI all measure coupling, and they measure it differently. Some are much easier to fool with volume conduction, where one source is picked up by two electrodes and looks like a connection between them.
+Clinical trials lean on EEG for its millisecond resolution, its portability and its low cost. At Biotrial, a contract research organisation hired by pharma companies to run their trials, the standard set-up was a 56-electrode cap. However, these caps present a bottleneck in the process, as they take a long time to fit and can be uncomfortable for participants. Clinical-grade 28-electrode caps are quicker and more comfortable, but present a reduction in the collected data. This study aimed to show whether the 56-electrode caps could be substituted with 28-electrode caps without impacting functional connectivity readouts.
 
 ## What I did
 
 EEG functional connectivity was compared between a 56-channel recording and the same recording with half the channels removed, so the two set-ups were tested on identical data rather than on different patients. Four metrics were included: coherence, phase locking value (PLV), phase lag index (PLI) and weighted phase lag index (wPLI).
 
-Preprocessing and source reconstruction were done in BESA Research, the signal was segmented into 2-second epochs, and the metrics were computed in BESA Connectivity. Agreement between set-ups was tested with paired t-tests on absolute values and on slopes, and with Bland-Altman plots. A montage diagram records which electrodes were kept and which were removed.
+Preprocessing and source reconstruction were done in BESA Research via Morlet wavelet, and the metrics were computed in BESA Connectivity. Agreement between set-ups was tested with paired t-tests on absolute values and on slopes, and with Bland-Altman plots. A montage diagram records which electrodes were kept and which were removed.
 
-A mathematical review of the four metrics assessed their vulnerability to volume conduction, their lag sensitivity and their statistical reliability, which is what the choice of metric for the pipeline rested on. That meant working through the Fourier transform and the Morlet wavelet underneath them, not just reading off the definitions.
-
-The processing pipeline was rewritten from MATLAB to Python, cutting runtime from over three hours to thirty minutes and removing the RAM crashes. The mode opératoire was written up so the rest of the team could run the pipeline.
-
-The electrode comparison was completed ahead of schedule, so a second question followed. As EEG implementation during clinical trials was a recent addition to protocols, I was asked to study EEG results from three neuropsychiatric datasets (MDD, Alzheimer's disease and schizophrenia), with the task of testing whether EEG sensitivity was sufficient to separate one condition from another.
+The processing pipeline was rewritten from MATLAB to Python, cutting runtime from over three hours to thirty minutes and removing the RAM crashes.
 
 ## What I found
 
-**Electrode count changes the values, not the trends.** The mean difference between the two set-ups was negative for all four metrics, so the lower electrode count gives higher connectivity values. The p-values are significant between absolute value pairs, but not between slope pairs. Absolute values are altered; temporal and spatial trends are largely preserved. So a clinical-grade cap works if you are studying relative trends over time. It does not work if you want to compare absolute values against a trial run at a different electrode count.
+**Electrode count changed the absolute values, not the temporal trends.** The mean difference between the two set-ups was negative for all four metrics, so the lower electrode count gives higher connectivity values. So a clinical-grade cap works when studying relative trends over time, but would not work between trial runs with different electrode counts.
 
 Most values fell within ±0.1 of each other for coherence and PLV, and within ±0.05 for PLI and wPLI. Between 4 and 6 per cent of points fell outside the limits of agreement. The Bland-Altman plots funnel: the spread widens as the mean increases, so the larger values are the least reliable.
 
 **PLI and wPLI held up best.** They had the smallest mean differences between set-ups, which fits their lower variance. They are also the two metrics built to discount zero-lag connections, which is exactly what volume conduction produces.
+
+The electrode comparison was completed ahead of schedule, so a second question followed. As EEG implementation during clinical trials was a recent addition to protocols, I was asked to study EEG results from three neuropsychiatric datasets (MDD, Alzheimer's disease and schizophrenia), with the task of testing whether EEG sensitivity was sufficient to separate one condition from another.
 
 **The disease signatures were region-specific, and they were not the same disruptions.** Each patient group was compared against the healthy controls recorded in the same study, channel pair by channel pair and band by band. In Alzheimer's, coherence fell against healthy controls in almost every channel pair and in every band; RAG-RLatTemp and RAG-mPFC were the exceptions, rising instead and most strongly in theta and alpha. In schizophrenia, PCC-RAG increased in alpha and theta, consistently across PLI and wPLI and to a lesser degree in coherence and PLV. In MDD, delta coherence was lower than in healthy controls.
 
