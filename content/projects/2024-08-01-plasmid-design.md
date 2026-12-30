@@ -6,7 +6,7 @@ place: "Vancouver, Canada"
 dates: "Aug 2024"
 filters: ["Molecular & cellular"]
 excerpt: "Developed three genetic devices through Gibson and Golden Gate assembly for the expression of localized fluorescent proteins in HCT-116 cells."
-keywords: "molecular cloning, PCR, Gibson Assembly, Golden Gate Assembly, MoClo, fluorescent proteins, subcellular localization, HCT-116, Benchling"
+keywords: "synthetic biology, molecular cloning, PCR, Gibson Assembly, Golden Gate Assembly, fluorescent proteins, subcellular localization, Benchling"
 # Photo slideshow: shown in this order, each with its caption.
 gallery:
   - src: /images/projects/plasmid-design/level0-map.png
@@ -31,7 +31,7 @@ gallery:
     caption: "The negative control, which showed no fluorescence as expected."
 ---
 
-**Keywords:** molecular cloning, PCR, Gibson Assembly, Golden Gate Assembly, MoClo, fluorescent proteins, subcellular localization, HCT-116, Benchling
+**Keywords:** synthetic biology, molecular cloning, PCR, Gibson Assembly, Golden Gate Assembly, fluorescent proteins, subcellular localization, Benchling
 
 ## The question
 

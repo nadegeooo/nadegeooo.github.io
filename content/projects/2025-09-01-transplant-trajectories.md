@@ -6,7 +6,7 @@ place: "Vancouver, Canada"
 dates: "Sept 2025 – May 2026"
 filters: ["AI & ML"]
 excerpt: "Capstone with BC Transplant: predicting patient kidney graft outcomes using survival and Bayesian joint models."
-keywords: "survival analysis, Cox models, linear mixed-effects models, Bayesian joint models (JMbayes2), decision trees, eGFR, kidney transplant, R"
+keywords: "survival analysis, kidney transplant, immunology, Cox models, linear mixed-effects models, Bayesian joint models, decision trees"
 # Photo slideshow: shown in this order, each with its caption.
 gallery:
   - src: /images/projects/transplant-trajectories/team-poster.jpg
@@ -29,7 +29,7 @@ gallery:
     caption: "Final presentation to the BC Provincial Transplant Immunology Laboratory and invited guests."
 ---
 
-**Keywords:** survival analysis, Cox models, linear mixed-effects models, Bayesian joint models (JMbayes2), decision trees, eGFR, kidney transplant, R
+**Keywords:** survival analysis, kidney transplant, immunology, Cox models, linear mixed-effects models, Bayesian joint models, decision trees
 
 ## The question
 

@@ -6,7 +6,7 @@ place: "Vancouver, Canada"
 dates: "Jun 2026 – Aug 2026"
 filters: ["Neuro", "AI & ML"]
 excerpt: "Modeled rs-fMRI dynamics in Parkinson tremor patients following focused ultrasound treatments using a Koopman VAE with a Transformer encoder."
-keywords: "Koopman operator, variational autoencoder, Transformer, rs-fMRI, low-intensity focused ultrasound, Parkinson's disease, perturbation analysis, PyTorch"
+keywords: "Parkinson's disease, rs-fMRI, low-intensity focused ultrasound, Koopman operator, variational autoencoder, Transformer encoder, perturbation analysis, PyTorch"
 # Photo slideshow: shown in this order, each with its caption.
 gallery:
   - src: /images/projects/lifus-brain-dynamics/delta-c-by-roi.jpg
@@ -25,7 +25,7 @@ gallery:
     caption: "Eigenvalue initialisation for the Koopman operator, sampled uniformly inside a ring in the complex plane."
 ---
 
-**Keywords:** Koopman operator, variational autoencoder, Transformer, rs-fMRI, low-intensity focused ultrasound, Parkinson's disease, perturbation analysis, PyTorch
+**Keywords:** Parkinson's disease, rs-fMRI, low-intensity focused ultrasound, Koopman operator, variational autoencoder, Transformer encoder, perturbation analysis, PyTorch
 
 ## The question
 

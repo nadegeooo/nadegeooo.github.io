@@ -6,7 +6,7 @@ place: "Rennes, France"
 dates: "Jun 2025 – Aug 2025"
 filters: ["Neuro", "Signal processing"]
 excerpt: "Studied EEG connectivity across depression, Alzheimer's and schizophrenia datasets within a clinical trials context (Biotrial)."
-keywords: "EEG, functional connectivity, coherence, PLI, wPLI, PLV, volume conduction, Bland-Altman, BESA, depression, Alzheimer's disease, schizophrenia"
+keywords: "EEG, functional connectivity, BESA, clinical trials, depression, Alzheimer's disease, schizophrenia"
 # Photo slideshow: shown in this order, each with its caption.
 gallery:
   - src: /images/projects/eeg-connectivity/poster.jpg
@@ -19,7 +19,7 @@ gallery:
     caption: "Average connectivity over time at both electrode counts. The values differ, the trend does not."
 ---
 
-**Keywords:** EEG, functional connectivity, coherence, PLI, wPLI, PLV, volume conduction, Bland-Altman, BESA, depression, Alzheimer's disease, schizophrenia
+**Keywords:** EEG, functional connectivity, BESA, clinical trials, depression, Alzheimer's disease, schizophrenia
 
 ## The question
 
