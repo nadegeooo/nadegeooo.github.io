@@ -5,8 +5,8 @@ role: "Capstone · BC Transplant"
 place: "Vancouver, Canada"
 dates: "Sept 2025 – May 2026"
 filters: ["AI & ML"]
-excerpt: "Capstone with BC Transplant: survival and joint modeling of kidney graft outcomes, delivered as a risk dashboard for transplant clinicians."
-keywords: "survival analysis, kidney transplant, immunology, Cox models, linear mixed-effects models, Bayesian joint models, decision trees"
+excerpt: "Capstone with BC Transplant: staged survival modeling of kidney graft outcomes, delivered as a risk dashboard for transplant clinicians."
+keywords: "survival analysis, kidney transplant, immunology, Cox models, linear mixed-effects models, decision trees"
 # Photo slideshow: shown in this order, each with its caption.
 gallery:
   - src: /images/projects/transplant-trajectories/team-poster.jpg
@@ -27,7 +27,7 @@ gallery:
     caption: "Final presentation to the BC Provincial Transplant Immunology Laboratory and invited guests."
 ---
 
-**Keywords:** survival analysis, kidney transplant, immunology, Cox models, linear mixed-effects models, Bayesian joint models, decision trees
+**Keywords:** survival analysis, kidney transplant, immunology, Cox models, linear mixed-effects models, decision trees
 
 ## The question
 
@@ -41,7 +41,7 @@ So: can a model trained on BC Transplant's own records do both, and stay interpr
 
 Developed a predictive trajectory model for British Columbia (BC) Transplant to predict transplant outcomes, informing graft failure risk stratification and resource allocation for 300+ annual transplant patients in BC.
 
-Designed a five-stage prediction pipeline spanning pre-operative risk assessment (Cox), post-transplant eGFR trajectory modeling (spline + LME), baseline and time-varying Cox survival models, and a Bayesian Joint Model (JMbayes2) for dynamic graft failure monitoring.
+Designed a five-stage prediction pipeline spanning pre-operative risk assessment (Cox), post-transplant eGFR trajectory modeling (spline + LME), baseline and time-varying Cox survival models with a rolling 6-month lookback window for continuous graft failure monitoring.
 
 Built a clinician-facing dashboard for patient risk visualization and trend analysis for pilot implementation at the University of British Columbia Hospital.
 
@@ -69,6 +69,6 @@ The system was presented to the lab and invited guests at the end of the project
 <!--
 Starting notes from your CV (not shown on the site):
 - Developed a predictive trajectory model for British Columbia (BC) Transplant to predict transplant outcomes, informing graft failure risk stratification and resource allocation for 300+ annual transplant patients in BC.
-- Designed a five-stage prediction pipeline spanning pre-operative risk assessment (Cox), post-transplant eGFR trajectory modeling (spline + LME), baseline and time-varying Cox survival models, and a Bayesian Joint Model (JMbayes2) for dynamic graft failure monitoring.
+- Designed a five-stage prediction pipeline spanning pre-operative risk assessment (Cox), post-transplant eGFR trajectory modeling (spline + LME), baseline and time-varying Cox survival models with a rolling 6-month lookback window for continuous graft failure monitoring.
 - Built a clinician-facing dashboard for patient risk visualization and trend analysis for pilot implementation at the University of British Columbia Hospital.
 -->
