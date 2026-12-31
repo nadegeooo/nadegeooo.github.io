@@ -5,7 +5,7 @@ role: "Capstone · BC Transplant"
 place: "Vancouver, Canada"
 dates: "Sept 2025 – May 2026"
 filters: ["AI & ML"]
-excerpt: "Capstone with BC Transplant: predicting patient kidney graft outcomes using survival and Bayesian joint models."
+excerpt: "Capstone with BC Transplant: survival and joint modeling of kidney graft outcomes, delivered as a risk dashboard for transplant clinicians."
 keywords: "survival analysis, kidney transplant, immunology, Cox models, linear mixed-effects models, Bayesian joint models, decision trees"
 # Photo slideshow: shown in this order, each with its caption.
 gallery:
