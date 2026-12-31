@@ -55,7 +55,7 @@ The dashboard started as a PyQt5 desktop prototype. Following the clinical team'
 
 Stage 1 sits below the 0.70 C-index threshold at 0.65, which is expected given how little clinical data is available prior to a transplant. It is a baseline that later pipeline stages refine, not a standalone clinical tool.
 
-**The biology held up.** HLA-DQ mismatch came out at a hazard ratio of 2.44, donor diabetes at 2.20, with eGFR slope at p < 0.001 and mean eGFR at p = 0.002. These match the literature: HLA-DQ mismatching has been associated with higher graft loss in cohorts of over 93,000 recipients, and eGFR trajectory predicts long-term outcomes better than any single lab value.
+**The biology held up.** HLA-DQ mismatch came out at a hazard ratio of 2.44, donor diabetes at 2.20, and mean eGFR at p = 0.002, with eGFR slope the strongest dynamic predictor in the time-varying model alongside the Stage 2 risk score. These match the literature: HLA-DQ mismatching has been associated with higher graft loss in cohorts of over 93,000 recipients, and eGFR trajectory predicts long-term outcomes better than any single lab value.
 
 **We identified a delayed-onset risk group.** The medium-risk group holds steady and then drops sharply at around 9 years. Baseline covariates do not catch it, which is the argument for continuous monitoring and for the staged architecture. What drives the late decline in graft success is still an open question, with the lab planning future investigations.
 
