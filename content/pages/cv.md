@@ -80,7 +80,7 @@ Technical Projects
 
 **Kidney Transplant Trajectory Modeling** · Capstone Project (BMEG 457) · *Sept 2025 – May 2026*
 * Developed a predictive trajectory model for British Columbia (BC) Transplant to predict transplant outcomes, informing graft failure risk stratification and resource allocation for 300+ annual transplant patients in BC.
-* Designed a five-stage prediction pipeline spanning pre-operative risk assessment (Cox), post-transplant eGFR trajectory modeling (spline + LME), baseline and time-varying Cox survival models, and a Bayesian Joint Model (JMbayes2) for dynamic graft failure monitoring.
+* Designed a five-stage prediction pipeline spanning pre-operative risk assessment (Cox), post-transplant eGFR trajectory modeling (spline + LME), baseline and time-varying Cox survival models with a rolling 6-month lookback window for continuous graft failure monitoring.
 * Built a clinician-facing dashboard for patient risk visualization and trend analysis for pilot implementation at the University of British Columbia Hospital.
 
 <p class="cv-project-link"><a href="/portfolio/2025-09-01-transplant-trajectories/">→ Project page</a></p>
