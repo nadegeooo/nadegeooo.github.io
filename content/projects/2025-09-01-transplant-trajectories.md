@@ -17,10 +17,8 @@ gallery:
     caption: "The five-stage pipeline, from a pre-operative Cox model to a time-varying Cox model that updates as new data arrives."
   - src: /images/projects/transplant-trajectories/pipeline.jpg
     caption: "What each stage models, what it takes in and what it passes to the next stage."
-  - src: /images/projects/transplant-trajectories/forecast-egfr.jpg
-    caption: "Avoiding peeking: eGFR clinically determines graft failure, so near-term values were replaced with a linear mixed-effects forecast."
   - src: /images/projects/transplant-trajectories/hazard-ratios.jpg
-    caption: "Hazard ratios from the baseline model across 2,700 patients."
+    caption: "Forest plot of the six-month baseline Cox model: hazard ratio, 95% confidence interval and p-value for each covariate, across 2,700 patients."
   - src: /images/projects/transplant-trajectories/stratification.jpg
     caption: "Graft survival by predicted risk group, with the number at risk underneath."
   - src: /images/projects/transplant-trajectories/dashboard.jpg
