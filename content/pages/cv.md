@@ -107,7 +107,7 @@ Technical Skills
 
 * **Laboratory Skills:** Mammalian cell culture, PCR, DNA transfection, molecular cloning (Gibson, Golden Gate, restriction-based), ELISA, Western blot, SDS-PAGE, RIPA, fluorescence microscopy, ImageJ, microfluidic probe, mass spectrometry, Benchling, NIH BLAST
 * **Neural Data:** EEG/ECG (MNE-Python, BESA), rs-fMRI, ICA, functional connectivity (coherence, PLI, wPLI), event-related potentials
-* **Programming & ML:** Python (PyTorch, TensorFlow, scikit-learn, SciPy, OpenCV), R, MATLAB, Git, deep learning (Transformers (self-attention), variational autoencoders, RNNs/LSTMs, CNNs, Koopman operator models of neural dynamics)
+* **Programming & ML:** Python (PyTorch, TensorFlow, scikit-learn, SciPy, OpenCV), R, MATLAB, Git, deep learning (Transformers, variational autoencoders, RNNs/LSTMs, CNNs, Koopman operator models of neural dynamics)
 * **Statistics:** Resampling and nonparametric inference (cluster-based permutation, permutation, bootstrap), multiple-comparison control (FDR, post-hoc contrasts), linear mixed-effects and survival models (Cox, Bayesian joint models), multiple and logistic regression, two-way ANOVA, power analysis, vector autoregression
 * **Certifications:** WHMIS, Biosafety, Chemical Safety, Radiation Safety, TCPS2 Ethics, CITI
 * **Languages:** English (native), French (native), Spanish (intermediate), Arabic (beginner)
