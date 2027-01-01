@@ -1,11 +1,11 @@
 ---
-title: "Kidney transplant trajectory modeling"
+title: "Kidney transplant trajectory modelling"
 date: 2025-09-01
 role: "Capstone · BC Transplant"
 place: "Vancouver, Canada"
 dates: "Sept 2025 – May 2026"
 filters: ["AI & ML"]
-excerpt: "Capstone with BC Transplant: staged survival modeling of kidney graft outcomes, delivered as a risk dashboard for transplant clinicians."
+excerpt: "Capstone with BC Transplant: staged survival modelling of kidney graft outcomes, delivered as a risk dashboard for transplant clinicians."
 keywords: "survival analysis, kidney transplant, immunology, Cox models, linear mixed-effects models, decision trees"
 # Photo slideshow: shown in this order, each with its caption.
 gallery:

@@ -59,7 +59,7 @@ Research Experience
 **Microfluidics Research Intern** · *May 2023 – Sept 2024*  
 [Laboratory of Microtechnologies for Quantitative Biomedicine (µQB)](https://www.micro-qb.org/) · Vancouver, Canada
 * Optimized biochemical lysis solution for microfluidic probe (chemical composition, time-of-lysis, end concentration, mass spectrometry compatibility) to enable spatial proteomic analysis of adherent cell subpopulations.
-* Investigated cadherin-mediated pancreatic, breast, and prostate cancer cell adhesion strength via substrate coatings (collagen, fibronectin, serum) in TGF-beta signaling and epithelial-to-mesenchymal (EMT) pathways.
+* Investigated cadherin-mediated pancreatic, breast, and prostate cancer cell adhesion strength via substrate coatings (collagen, fibronectin, serum) in TGF-beta signalling and epithelial-to-mesenchymal (EMT) pathways.
 * Presented research at the UBC SBME Symposium and delivered flash presentation to 100+ attendees at CBR/LSI Research Day. Fielded technical questions from researchers and faculty on design rationale and future applications.
 * Created impact summaries for successful grant proposals, and co-designed the laboratory website.
 
@@ -78,9 +78,9 @@ Publications and Manuscripts
 Technical Projects
 ======
 
-**Kidney Transplant Trajectory Modeling** · Capstone Project (BMEG 457) · *Sept 2025 – May 2026*
+**Kidney Transplant Trajectory Modelling** · Capstone Project (BMEG 457) · *Sept 2025 – May 2026*
 * Developed a predictive trajectory model for British Columbia (BC) Transplant to predict transplant outcomes, informing graft failure risk stratification and resource allocation for 300+ annual transplant patients in BC.
-* Designed a five-stage prediction pipeline spanning pre-operative risk assessment (Cox), post-transplant eGFR trajectory modeling (spline + LME), baseline and time-varying Cox survival models with a rolling 6-month lookback window for continuous graft failure monitoring.
+* Designed a five-stage prediction pipeline spanning pre-operative risk assessment (Cox), post-transplant eGFR trajectory modelling (spline + LME), baseline and time-varying Cox survival models with a rolling 6-month lookback window for continuous graft failure monitoring.
 * Built a clinician-facing dashboard for patient risk visualization and trend analysis for pilot implementation at the University of British Columbia Hospital.
 
 <p class="cv-project-link"><a href="/portfolio/2025-09-01-transplant-trajectories/">→ Project page</a></p>
