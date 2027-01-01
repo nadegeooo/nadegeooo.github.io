@@ -35,7 +35,7 @@ Research Experience
 
 **Research Intern, Master's (M2) Thesis** · *Nov 2026 – Present*  
 [Institut de Recherche Biomédicale des Armées (IRBA)](https://irba.sante.defense.gouv.fr/) · Brétigny-sur-Orge, France
-* Investigating whether heartbeat-evoked potentials (HEPs), an EEG marker of cardiac interoception, distinguish neurofeedback learners from non-learners in a double-blind, placebo-controlled EEG neurofeedback study (N = 101).
+* Investigating whether heartbeat-evoked potentials (HEPs), an EEG marker of cardiac interoception, distinguish neurofeedback learners from non-learners in a double-blind, sham-controlled EEG neurofeedback study (N = 101).
 * Developing an HEP processing pipeline in Python: EEG artifact correction, ECG R-peak detection, R-peak-locked epoching, and cardiac field artifact control, with surrogate-heartbeat quality control.
 
 <p class="cv-project-link"><a href="/portfolio/2026-11-01-hep-neurofeedback/">→ Project page</a></p>
@@ -44,6 +44,7 @@ Research Experience
 [McKeown Lab, UBC](https://mckeownlab.ca/) · Vancouver, Canada
 * Implemented a Koopman operator-based variational autoencoder with a Transformer encoder ([BRICK](https://pmc.ncbi.nlm.nih.gov/articles/PMC12628071/)) from its published formulation, to model rs-fMRI dynamics in 19 Parkinson's disease patients receiving Low-Intensity Focused Ultrasound (LIFUS) at two targets (VIM, zona incerta).
 * Quantified the model's latent control mechanism through targeted signal perturbation and variance decomposition, then validated the model's learned connectivity structure against independent neuroanatomical literature.
+* Benchmarked model output against a Vector Autoregression (VAR) baseline using paired t-tests with Benjamini-Hochberg FDR correction, demonstrating ~1.8x larger effect sizes than the VAR baseline.
 * Identified an order-dependent priming effect in brain network dynamics, where the first LIFUS treatment altered the brain's response to a subsequent treatment. Distinct neural signatures for each stimulation target were consistent with leading theoretical models of Parkinsonian tremor.
 
 <p class="cv-project-link"><a href="/portfolio/2026-06-01-lifus-brain-dynamics/">→ Project page</a></p>
@@ -51,7 +52,8 @@ Research Experience
 **Neuroscience Data Analyst** · *Jun 2025 – Aug 2025*  
 [Biotrial Neuroscience](https://www.biotrial.com/solutions-services/corelab/) · Rennes, France
 * Analyzed EEG functional connectivity across three neuropsychiatric clinical datasets (MDD, Alzheimer's disease, schizophrenia), identifying region-specific disruptions relevant to disease classification and early pharmacological effect.
-* Evaluated trade-offs between high-density (64-ch) and clinical-grade (32-ch) EEG systems. Determined that lower electrode count inflated connectivity values but preserved temporal trends, informing future study design.
+* Evaluated trade-offs between high-density (56-ch) and clinical-grade (28-ch) EEG systems. Determined that lower electrode count inflated connectivity values but preserved temporal trends, informing future study design.
+* Optimized EEG processing pipeline, reducing runtime from 3+ hours to 30 minutes and eliminating RAM crashes.
 * Conducted mathematical review of functional connectivity metrics (coherence, PLI, wPLI, PLV) to evaluate vulnerability to volume conduction, lag sensitivity, and statistical reliability; findings informed selection of optimal metrics for streamlined analysis pipeline.
 
 <p class="cv-project-link"><a href="/portfolio/2025-06-01-eeg-connectivity/">→ Project page</a></p>
@@ -59,16 +61,15 @@ Research Experience
 **Microfluidics Research Intern** · *May 2023 – Sept 2024*  
 [Laboratory of Microtechnologies for Quantitative Biomedicine (µQB)](https://www.micro-qb.org/) · Vancouver, Canada
 * Optimized biochemical lysis solution for microfluidic probe (chemical composition, time-of-lysis, end concentration, mass spectrometry compatibility) to enable spatial proteomic analysis of adherent cell subpopulations.
+* Developed Python pipeline for cell delamination quantification from time-lapse videos (OpenCV + Ruptures change-point detection), enabling high-throughput screening of adhesion factors.
 * Investigated cadherin-mediated pancreatic, breast, and prostate cancer cell adhesion strength via substrate coatings (collagen, fibronectin, serum) in TGF-beta signalling and epithelial-to-mesenchymal (EMT) pathways.
 * Presented research at the UBC SBME Symposium and delivered flash presentation to 100+ attendees at CBR/LSI Research Day. Fielded technical questions from researchers and faculty on design rationale and future applications.
-* Created impact summaries for successful grant proposals, and co-designed the laboratory website.
 
 <p class="cv-project-link"><a href="/portfolio/2023-05-01-cell-2-spec/">→ Project page</a></p>
 
 **Laboratory Technician** · *May 2021 – Sept 2021, Apr 2022 – Sept 2022*  
 [BC NeuroImmunology Lab](https://bcneuro.ca/) · Vancouver, Canada
 * Conducted cell culture and molecular assays, including HEK 293T transfection with neuron antibody receptor DNA, ELISA, and Western blot, for Cell Based Assay diagnosis through fluorescence image microscopy.
-* Supported radioimmunoprecipitation (RIPA) assays and received comprehensive radiation training to safely handle I-125.
 
 Publications and Manuscripts
 ======
@@ -88,8 +89,7 @@ Technical Projects
 **Ski Tech Startup** · New Venture Design (APSC 486) · *Sept 2025 – May 2026*
 * Co-founded early stage ski-tech startup with a cross-disciplinary team, developing a wearable IMU-based performance tracking device for recreational and competitive freestyle skiers.
 * Developed Python data-processing pipeline including ESKF filter for orientation estimation and quaternion-based motion tracking, and feature extraction using a 1D CNN with logistic regression classifier for ski trick recognition.
-* Conducted end-to-end market analysis: B2C market sizing, customer validation interviews, decision-network mapping, competitor benchmarking, revenue and pricing evaluation, technical feasibility review, and patent landscape search.
-* Represented SKADI at pitch competitions, refining investor-facing narrative and product positioning based on feedback.
+* Conducted end-to-end market analysis (B2C market sizing, customer validation interviews, decision-network mapping, competitor benchmarking, revenue and pricing evaluation, technical feasibility review, patent landscape search) and represented SKADI at pitch competitions, refining the investor-facing narrative and product positioning on investor feedback.
 
 <p class="cv-project-link"><a href="/portfolio/2025-09-02-skadi/">→ Project page</a></p>
 
@@ -97,8 +97,7 @@ Leadership
 ======
 
 **Project Manager** · UBC BEST Biochemical Innovations Team (BIT) · Vancouver, Canada · *Sept 2024 – Apr 2026*
-* Collaborated with a multidisciplinary team to investigate the effects of quercetin on insulin secretion in pancreatic islets.
-* Conducted islet picking, quercetin treatments and ELISAs on patient samples. Refined standard operating procedures.
+* Collaborated with a multidisciplinary team to investigate the effects of quercetin on insulin secretion in pancreatic islets, conducting islet picking, quercetin treatments and ELISAs on patient samples, and refining the standard operating procedures.
 * Mentored 7 junior team members on lab protocols and experimental design. Conducted resume, cover letter and poster design and presentation workshops to prepare cohort for internships and research conferences.
 
 <p class="cv-project-link"><a href="/portfolio/2024-09-01-quercetin-islets/">→ Project page</a></p>
