@@ -17,7 +17,7 @@ gallery:
 
 ## The question
 
-Neurofeedback is a closed-loop method in which individuals learn to self-regulate their brain activity from real-time feedback. After six decades of research, and applications ranging from ADHD and epilepsy to cognitive performance, its efficacy remains highly variable with 30 to 50% of individuals as non-learners. That variability is the main obstacle to using neurofeedback as a clinical or preventive tool.
+Neurofeedback is a closed-loop method in which individuals learn to self-regulate their brain activity from real-time feedback. After six decades of research, and applications ranging from ADHD and epilepsy to cognitive performance, its efficacy remains highly variable, with 30 to 50% of individuals as non-learners. That variability limits the reliability of neurofeedback protocols, and with it their use as clinical and preventive tools.
 
 This work builds on a double-blind, sham-controlled study at IRBA in which healthy adults were trained to increase their individual alpha frequency (IAF), a parieto-occipital rhythm proposed to shape the timing of visual attention. Under an identical protocol, 44% of participants in the neurofeedback group did not increase their IAF.
 
