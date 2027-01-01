@@ -23,6 +23,6 @@ export const site = {
 export const projectFilters = [
   { tag: "Molecular & cellular", slug: "molecular" },
   { tag: "Neuro", slug: "neuro" },
-  { tag: "Signal processing", slug: "signal" },
   { tag: "AI & ML", slug: "ai" },
+  { tag: "Signal processing", slug: "signal" },
 ] as const;
