@@ -7,8 +7,10 @@ dates: "Nov 2026 – present"
 filters: ["Neuro", "Signal processing"]
 excerpt: "Master's thesis at IRBA studying whether HEP (an EEG marker of cardiac interoception) predicts neurofeedback learning efficiency."
 keywords: "neurofeedback, heartbeat-evoked potentials, interoception, EEG, ECG R-peak detection, cardiac field artifact, cluster-based permutation statistics"
-# To add an image: put it in public/images/projects/ and remove the # below.
-# image: /images/projects/hep-neurofeedback.jpg
+# Photo slideshow: shown in this order, each with its caption.
+gallery:
+  - src: /images/projects/hep-neurofeedback/irba.jpg
+    caption: "The IRBA campus at Brétigny-sur-Orge, where the thesis work is carried out."
 ---
 
 **Keywords:** neurofeedback, heartbeat-evoked potentials, interoception, EEG, ECG R-peak detection, cardiac field artifact, cluster-based permutation statistics
