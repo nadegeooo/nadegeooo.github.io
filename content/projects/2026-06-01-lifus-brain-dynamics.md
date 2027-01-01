@@ -12,17 +12,15 @@ gallery:
   - src: /images/projects/lifus-brain-dynamics/delta-c-by-roi.jpg
     caption: "Change in control gain by region, pooled across leave-one-subject-out folds and split by target and treatment order."
   - src: /images/projects/lifus-brain-dynamics/c-across-treatments.jpg
-    caption: "Control gain across all four stages of the crossover, normalised so that the first pre-treatment value sits at zero."
+    caption: "Control gain across all four stages of the crossover, normalized so that the first pre-treatment value sits at zero."
+  - src: /images/projects/lifus-brain-dynamics/var-baseline.jpg
+    caption: "Change in region-to-region coupling recovered by a first-order vector autoregression baseline, pooled across both targets."
   - src: /images/projects/lifus-brain-dynamics/delta-k.jpg
     caption: "Difference in region-to-region latent coupling between the post-sonication and pre-sonication models."
-  - src: /images/projects/lifus-brain-dynamics/k-coupling.jpg
-    caption: "Region-to-region latent coupling learned by the Koopman operator for one held-out subject."
-  - src: /images/projects/lifus-brain-dynamics/var-baseline.jpg
-    caption: "The same comparison from a first-order vector autoregression baseline, pooled across both targets."
-  - src: /images/projects/lifus-brain-dynamics/pareto.jpg
-    caption: "Pareto frontier used to pick the loss weighting, trading reconstruction error against classification cross-entropy."
-  - src: /images/projects/lifus-brain-dynamics/eigenvalues.jpg
-    caption: "Eigenvalue initialisation for the Koopman operator, sampled uniformly inside a ring in the complex plane."
+  - src: /images/projects/lifus-brain-dynamics/training-loss.jpg
+    caption: "Training and validation loss for the full model, with the best epoch marked: total loss, reconstruction loss, the two KL terms and the classification loss."
+  - src: /images/projects/lifus-brain-dynamics/stability-perturbation.jpg
+    caption: "Stability check on one held-out subject, with lh_GPe held perturbed from timepoint 120 to the end of the scan: the perturbed prediction is shown against the unperturbed prediction and the raw BOLD signal in all 24 regions."
 ---
 
 **Keywords:** Parkinson's disease tremor, rs-fMRI, low-intensity focused ultrasound, Koopman operator, variational autoencoder, Transformer encoder, perturbation analysis, PyTorch
@@ -37,7 +35,7 @@ Low-intensity focused ultrasound is a non-invasive way to reach either one. The 
 
 A previous study in this cohort found a clear behavioural difference between sonicating VIM and sonicating ZI, but its imaging analysis, which used static functional connectivity and fALFF, found little corresponding signature. Both of those metrics collapse a whole scan into one number per region or region pair, and tremor is not a static phenomenon.
 
-So: does LIFUS produce a network-level reorganisation of brain dynamics that a static, region-restricted connectivity analysis is structurally unable to detect?
+So: does LIFUS produce a network-level reorganization of brain dynamics that a static, region-restricted connectivity analysis is structurally unable to detect?
 
 ## What I did
 
@@ -45,7 +43,7 @@ Implemented a Koopman operator-based variational autoencoder with a Transformer 
 
 The Koopman framework lifts nonlinear dynamics into a higher-dimensional space where they evolve linearly, so a single fixed matrix K can propagate the brain state forward. That alone has no way to account for a response to an external stimulus, or for one patient deviating from the population. BRICK adds a control term: at each timestep the state is the autonomous evolution K·g plus a correction C·u estimated from the observed BOLD signal. K captures the shared rules governing how brain states evolve. C captures the gain on each patient's own spontaneous signal. Sonication should show up in C.
 
-The choice of this architecture over a neural network was deliberate. A network can model richer nonlinear structure but cannot be decomposed back into regional or temporal contributions, and the whole point here is to localise sonication-driven change region by region.
+The choice of this architecture over a neural network was deliberate. A network can model richer nonlinear structure but cannot be decomposed back into regional or temporal contributions, and the whole point here is to localize sonication-driven change region by region.
 
 Conducted a hyperparameter sensitivity study using coordinate descent and Pareto frontier analysis.
 
@@ -67,7 +65,7 @@ Both of those track the behavioural findings already reported in this cohort, wh
 
 **BRICK recovers more than the standard method does on the same data.** Neither method survived FDR correction, but BRICK's median Cohen's |d| was about 1.8 times the VAR baseline's, and it found one surviving region for ZI where VAR found none. Both are underpowered at N=19: a power analysis says detecting an effect at 80% power here would need a Cohen's d of 1.106, which is 6 to 7 times VAR's observed median.
 
-**The learned structure is anatomically plausible.** Ranking each region by total coupling and comparing against the literature, regions described as highly connected ranked higher on average. lh_GPe came out first, matching its description as a central basal ganglia hub, and lh_Pu came out last, matching the putamen's comparatively localised connectivity. Two outliers are interesting rather than worrying: rh_STH ranked 19th of 24 despite the subthalamic nucleus being a known hub, which matches reports of reduced STN-sensorimotor connectivity in Parkinson's; and coupling was asymmetric between hemispheres, which fits the asymmetry of the disease and the fact that every sonication target here was left-hemisphere.
+**The learned structure is anatomically plausible.** Ranking each region by total coupling and comparing against the literature, regions described as highly connected ranked higher on average. lh_GPe came out first, matching its description as a central basal ganglia hub, and lh_Pu came out last, matching the putamen's comparatively localized connectivity. Two outliers are interesting rather than worrying: rh_STH ranked 19th of 24 despite the subthalamic nucleus being a known hub, which matches reports of reduced STN-sensorimotor connectivity in Parkinson's; and coupling was asymmetric between hemispheres, which fits the asymmetry of the disease and the fact that every sonication target here was left-hemisphere.
 
 A manuscript is in preparation.
 
